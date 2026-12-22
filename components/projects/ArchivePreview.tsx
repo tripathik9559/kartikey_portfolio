@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { Github, ArrowRight, ExternalLink } from 'lucide-react';
 import AnimatedSection from '@/components/ui/AnimatedSection';
-import { archiveProjects } from '@/lib/data';
+import { archiveProjects, liveFor } from '@/lib/data';
 
 export default function ArchivePreview() {
   const preview = archiveProjects.slice(0, 6);
@@ -12,7 +12,7 @@ export default function ArchivePreview() {
     <section
       id="archive"
       className="px-8 xl:px-14 2xl:px-20 py-20"
-      style={{ borderTop: '1px solid rgba(59,130,246,0.07)' }}
+      style={{ borderTop: '1px solid rgba(20,184,166,0.07)' }}
     >
       <AnimatedSection className="flex items-end justify-between mb-10">
         <div>
@@ -41,7 +41,7 @@ export default function ArchivePreview() {
       <AnimatedSection delay={100}>
         <div
           className="rounded-xl overflow-hidden"
-          style={{ border: '1px solid rgba(59,130,246,0.1)' }}
+          style={{ border: '1px solid rgba(20,184,166,0.1)' }}
         >
           <table className="archive-table">
             <thead>
@@ -62,6 +62,13 @@ export default function ArchivePreview() {
                     >
                       {proj.name}
                     </span>
+{liveFor(proj.github) && (
+<a href={liveFor(proj.github)!} target="_blank" rel="noopener noreferrer"
+  className="inline-flex items-center gap-1 ml-2 text-xs px-2 py-0.5 rounded-full font-outfit whitespace-nowrap"
+  style={{ background: 'rgba(16,185,129,0.12)', border: '1px solid rgba(16,185,129,0.35)', color: '#34D399' }}>
+  <ExternalLink size={10} /> Live Demo
+</a>
+)}
                   </td>
                   <td>
                     <span className="font-mono text-xs" style={{ color: '#475569' }}>

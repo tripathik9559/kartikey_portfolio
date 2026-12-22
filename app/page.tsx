@@ -33,7 +33,7 @@ export default function HomePage() {
       {/* Desktop Footer */}
       <footer
         className="hidden lg:flex items-center justify-between px-8 xl:px-14 py-5"
-        style={{ borderTop: '1px solid rgba(59,130,246,0.08)' }}
+        style={{ borderTop: '1px solid rgba(20,184,166,0.08)' }}
       >
         <p className="font-outfit text-xs" style={{ color: '#334155' }}>
           © 2024 Kartikey Kumar Tripathi. All rights reserved.

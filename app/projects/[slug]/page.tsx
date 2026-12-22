@@ -50,12 +50,12 @@ export default function ProjectDetailPage({ params }: PageProps) {
         ══════════════════════════════ */}
         <div className="relative overflow-hidden" style={{ minHeight: 380 }}>
           <div className="absolute inset-0"
-            style={{ background: 'linear-gradient(135deg,#070B14 0%,#0D1525 60%,#070B14 100%)' }} />
+            style={{ background: 'linear-gradient(135deg,#06100F 0%,#0B1A18 60%,#06100F 100%)' }} />
           <div className="absolute inset-0 grid-bg" style={{ backgroundSize: '40px 40px', opacity: 0.8 }} />
           {/* Glow orb */}
           <div className="absolute pointer-events-none"
             style={{ top: '-30%', left: '25%', width: '55%', height: '140%',
-              background: 'radial-gradient(ellipse,rgba(59,130,246,0.18) 0%,transparent 70%)' }} />
+              background: 'radial-gradient(ellipse,rgba(20,184,166,0.18) 0%,transparent 70%)' }} />
 
           <div className="relative px-8 xl:px-14 pt-10 pb-16" style={{ zIndex: 1 }}>
             {/* Breadcrumb */}
@@ -102,7 +102,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
               {/* Right — quick meta card */}
               <div className="lg:col-span-2">
                 <div className="rounded-2xl p-5 space-y-4"
-                  style={{ background: 'rgba(12,18,32,0.8)', border: '1px solid rgba(59,130,246,0.12)' }}>
+                  style={{ background: 'rgba(10,24,22,0.8)', border: '1px solid rgba(20,184,166,0.12)' }}>
                   {[
                     { icon: User2,   label: 'My Role',   value: project.role },
                     { icon: Clock,   label: 'Year',      value: String(project.year) },
@@ -111,8 +111,8 @@ export default function ProjectDetailPage({ params }: PageProps) {
                   ].map(({ icon: Icon, label, value }) => (
                     <div key={label} className="flex items-start gap-3">
                       <div className="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"
-                        style={{ background: 'rgba(59,130,246,0.1)' }}>
-                        <Icon size={13} style={{ color: '#60A5FA' }} />
+                        style={{ background: 'rgba(20,184,166,0.1)' }}>
+                        <Icon size={13} style={{ color: '#2DD4BF' }} />
                       </div>
                       <div>
                         <p className="font-outfit text-xs mb-0.5" style={{ color: '#475569' }}>{label}</p>
@@ -137,7 +137,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
 
               {/* Overview */}
               <section>
-                <SectionHeading icon={Zap} title="Project Overview" color="#60A5FA" />
+                <SectionHeading icon={Zap} title="Project Overview" color="#2DD4BF" />
                 <p className="font-outfit text-base leading-relaxed" style={{ color: '#64748B' }}>
                   {project.longDescription}
                 </p>
@@ -173,12 +173,12 @@ export default function ProjectDetailPage({ params }: PageProps) {
               {/* My Contribution */}
               {project.contribution && project.contribution.length > 0 && (
                 <section>
-                  <SectionHeading icon={Users2} title="My Contribution" color="#22D3EE" />
+                  <SectionHeading icon={Users2} title="My Contribution" color="#34D399" />
                   <div className="space-y-2.5 mb-4">
                     {(project.contribution ?? []).map((item, i) => (
                       <div key={i} className="flex items-start gap-3 p-3.5 rounded-xl"
-                        style={{ background: 'rgba(6,182,212,0.05)', border: '1px solid rgba(6,182,212,0.12)' }}>
-                        <CheckCircle size={13} className="flex-shrink-0 mt-0.5" style={{ color: '#22D3EE' }} />
+                        style={{ background: 'rgba(16,185,129,0.05)', border: '1px solid rgba(16,185,129,0.12)' }}>
+                        <CheckCircle size={13} className="flex-shrink-0 mt-0.5" style={{ color: '#34D399' }} />
                         <span className="font-outfit text-sm leading-relaxed" style={{ color: '#94A3B8' }}>{item}</span>
                       </div>
                     ))}
@@ -231,12 +231,12 @@ export default function ProjectDetailPage({ params }: PageProps) {
 
               {/* Learnings */}
               <section>
-                <SectionHeading icon={Lightbulb} title="Key Learnings" color="#60A5FA" />
+                <SectionHeading icon={Lightbulb} title="Key Learnings" color="#2DD4BF" />
                 <div className="space-y-3">
                   {(project.learnings ?? []).map((learning, i) => (
                     <div key={i} className="flex items-start gap-3 p-4 rounded-xl"
-                      style={{ background: 'rgba(59,130,246,0.05)', border: '1px solid rgba(59,130,246,0.1)' }}>
-                      <ArrowRight size={14} className="flex-shrink-0 mt-0.5" style={{ color: '#60A5FA' }} />
+                      style={{ background: 'rgba(20,184,166,0.05)', border: '1px solid rgba(20,184,166,0.1)' }}>
+                      <ArrowRight size={14} className="flex-shrink-0 mt-0.5" style={{ color: '#2DD4BF' }} />
                       <p className="font-outfit text-sm leading-relaxed" style={{ color: '#94A3B8' }}>{learning}</p>
                     </div>
                   ))}
@@ -244,9 +244,9 @@ export default function ProjectDetailPage({ params }: PageProps) {
               </section>
 
               {/* Screenshots — only for featured projects */}
-              {project.featured && (
+              {(project.featured || ['ai-train-traffic-control', 'artistic-avenue', 'college-exam-platform', 'ipl-data-analysis', 'stock-price-prediction'].includes(project.slug)) && (
               <section>
-                <SectionHeading icon={Layers} title="Screenshots" color="#06B6D4" />
+                <SectionHeading icon={Layers} title="Screenshots" color="#10B981" />
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                   {[1, 2, 3].map((n) => (
                     <div
@@ -271,7 +271,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
 
               {/* Tech stack deep-dive */}
               <div className="rounded-2xl p-5 sticky top-6"
-                style={{ background: 'rgba(12,18,32,0.8)', border: '1px solid rgba(59,130,246,0.1)' }}>
+                style={{ background: 'rgba(10,24,22,0.8)', border: '1px solid rgba(20,184,166,0.1)' }}>
                 <h3 className="font-syne font-bold text-sm mb-4" style={{ color: '#F0F4FF' }}>Tech Stack</h3>
                 <div className="flex flex-wrap gap-2">
                   {(project.techStack ?? (project as any).tech ?? []).map((tech: string) => (
@@ -279,7 +279,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
                   ))}
                 </div>
 
-                <div className="mt-5 pt-4" style={{ borderTop: '1px solid rgba(59,130,246,0.08)' }}>
+                <div className="mt-5 pt-4" style={{ borderTop: '1px solid rgba(20,184,166,0.08)' }}>
                   <h3 className="font-syne font-bold text-sm mb-3" style={{ color: '#F0F4FF' }}>Key Features</h3>
                   <div className="space-y-2">
                     {(project.features ?? []).map((f) => (
@@ -292,27 +292,27 @@ export default function ProjectDetailPage({ params }: PageProps) {
                 </div>
 
                 {/* Metrics */}
-                <div className="mt-5 pt-4" style={{ borderTop: '1px solid rgba(59,130,246,0.08)' }}>
+                <div className="mt-5 pt-4" style={{ borderTop: '1px solid rgba(20,184,166,0.08)' }}>
                   <h3 className="font-syne font-bold text-sm mb-3" style={{ color: '#F0F4FF' }}>Metrics</h3>
                   <div className="space-y-2">
                     {(project.metrics ?? []).map((m) => (
                       <div key={m.label} className="flex items-center justify-between py-1.5 px-3 rounded-lg"
                         style={{ background: 'rgba(255,255,255,0.03)' }}>
                         <span className="font-outfit text-xs" style={{ color: '#475569' }}>{m.label}</span>
-                        <span className="font-mono text-xs font-bold" style={{ color: '#60A5FA' }}>{m.value}</span>
+                        <span className="font-mono text-xs font-bold" style={{ color: '#2DD4BF' }}>{m.value}</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
                 {/* Database section */}
-                <div className="mt-5 pt-4" style={{ borderTop: '1px solid rgba(59,130,246,0.08)' }}>
+                <div className="mt-5 pt-4" style={{ borderTop: '1px solid rgba(20,184,166,0.08)' }}>
                   <div className="flex items-center gap-2 mb-3">
-                    <Database size={13} style={{ color: '#22D3EE' }} />
+                    <Database size={13} style={{ color: '#34D399' }} />
                     <h3 className="font-syne font-bold text-sm" style={{ color: '#F0F4FF' }}>Database</h3>
                   </div>
                   <div className="rounded-xl overflow-hidden"
-                    style={{ border: '1px solid rgba(6,182,212,0.2)' }}>
+                    style={{ border: '1px solid rgba(16,185,129,0.2)' }}>
                     <img
                       src={`/diagrams/${project.slug}-er.svg`}
                       alt={`${project.title} ER Diagram`}
@@ -322,7 +322,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
                 </div>
 
                 {/* Links */}
-                <div className="mt-5 pt-4 space-y-2" style={{ borderTop: '1px solid rgba(59,130,246,0.08)' }}>
+                <div className="mt-5 pt-4 space-y-2" style={{ borderTop: '1px solid rgba(20,184,166,0.08)' }}>
                   <a href={project.github ?? undefined} target="_blank" rel="noopener noreferrer" className="btn-primary w-full justify-center text-sm">
                     <Github size={14} /> View on GitHub
                   </a>
@@ -338,14 +338,14 @@ export default function ProjectDetailPage({ params }: PageProps) {
           </div>
 
           {/* ── Next Project ── */}
-          <div className="mt-14 pt-10" style={{ borderTop: '1px solid rgba(59,130,246,0.08)' }}>
+          <div className="mt-14 pt-10" style={{ borderTop: '1px solid rgba(20,184,166,0.08)' }}>
             <div className="flex items-center justify-between">
               <Link href="/#projects" className="btn-ghost items-center gap-2">
                 <ArrowLeft size={14} /> All Projects
               </Link>
               <Link href={`/projects/${nextProject.slug}`}
                 className="flex items-center gap-3 px-5 py-3 rounded-xl group transition-all"
-                style={{ background: 'rgba(12,18,32,0.7)', border: '1px solid rgba(59,130,246,0.1)' }}>
+                style={{ background: 'rgba(10,24,22,0.7)', border: '1px solid rgba(20,184,166,0.1)' }}>
                 <div className="text-right">
                   <p className="font-outfit text-xs mb-0.5" style={{ color: '#475569' }}>Next Project</p>
                   <p className="font-syne font-semibold text-sm group-hover:text-blue-400 transition-colors"
@@ -353,7 +353,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
                     {nextProject.title}
                   </p>
                 </div>
-                <ArrowRight size={16} style={{ color: '#60A5FA' }} />
+                <ArrowRight size={16} style={{ color: '#2DD4BF' }} />
               </Link>
             </div>
           </div>

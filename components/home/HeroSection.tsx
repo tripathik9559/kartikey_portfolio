@@ -6,14 +6,14 @@ import ParticleField from './ParticleField';
 import { personalInfo } from '@/lib/data';
 
 const techChips = [
-  { label: 'Python',      color: '#3776AB' },
-  { label: 'Django',      color: '#44B78B' },
-  { label: 'FastAPI',     color: '#009688' },
-  { label: 'PostgreSQL',  color: '#336791' },
-  { label: 'Docker',      color: '#2496ED' },
-  { label: 'Redis',       color: '#DC382D' },
-  { label: 'Node.js',     color: '#339933' },
-  { label: 'GenAI',       color: '#10A37F' },
+  { label: 'Python',       color: '#3776AB' },
+  { label: 'SQL',          color: '#10B981' },
+  { label: 'Pandas',       color: '#8B5CF6' },
+  { label: 'NumPy',        color: '#2496ED' },
+  { label: 'Matplotlib',   color: '#10B981' },
+  { label: 'Power BI',     color: '#44B78B' },
+  { label: 'Excel',        color: '#F59E0B' },
+  { label: 'PostgreSQL',   color: '#336791' },
 ];
 
 export default function HeroSection() {
@@ -35,7 +35,7 @@ export default function HeroSection() {
           top: '-20%', left: '30%',
           width: '70%', height: '80%',
           background:
-            'radial-gradient(ellipse at center, rgba(59,130,246,0.18) 0%, rgba(6,182,212,0.08) 40%, transparent 70%)',
+            'radial-gradient(ellipse at center, rgba(20,184,166,0.18) 0%, rgba(16,185,129,0.08) 40%, transparent 70%)',
           zIndex: 0,
         }}
       />
@@ -57,7 +57,7 @@ export default function HeroSection() {
             {/* Role badge */}
             <div className="section-tag w-fit animate-fade-up">
               <Zap size={10} />
-              GenAI Engineer & Software Developer
+              Aspiring Data Analyst
             </div>
 
             {/* Name */}
@@ -77,10 +77,10 @@ export default function HeroSection() {
               className="font-outfit text-base leading-relaxed max-w-lg animate-fade-up"
               style={{ color: '#64748B', animationDelay: '160ms' }}
             >
-              Building{' '}
-              <span style={{ color: '#60A5FA' }}>AI Applications</span>,{' '}
-              <span style={{ color: '#22D3EE' }}>Intelligent Systems</span>, and{' '}
-              <span style={{ color: '#A78BFA' }}>Scalable Software Solutions</span>{' '}
+              Turning raw data into insight with{' '}
+              <span style={{ color: '#2DD4BF' }}>Data Analysis</span>,{' '}
+              <span style={{ color: '#34D399' }}>SQL Reports</span>, and{' '}
+              <span style={{ color: '#A78BFA' }}>Clear Visualisations</span>{' '}
               that solve real-world problems.
             </p>
 
@@ -214,20 +214,20 @@ export default function HeroSection() {
                     position: 'absolute',
                     inset: 0,
                     borderRadius: '20px',
-                    background: 'linear-gradient(135deg, rgba(59,130,246,0.25), rgba(6,182,212,0.15))',
+                    background: 'linear-gradient(135deg, rgba(20,184,166,0.25), rgba(16,185,129,0.15))',
                     alignItems: 'center',
                     justifyContent: 'center',
                     flexDirection: 'column',
                     zIndex: 10,
                   }}>
-                    <span className="font-syne font-bold" style={{ fontSize: '4rem', color: '#60A5FA' }}>KK</span>
-                    <span className="font-outfit text-sm mt-2" style={{ color: '#60A5FA', opacity: 0.6 }}>Add photo.jpg to /public</span>
+                    <span className="font-syne font-bold" style={{ fontSize: '4rem', color: '#2DD4BF' }}>KK</span>
+                    <span className="font-outfit text-sm mt-2" style={{ color: '#2DD4BF', opacity: 0.6 }}>Add photo.jpg to /public</span>
                   </div>
 
                   {/* Inner light gradient */}
                   <div style={{
                     position: 'absolute', inset: 0, borderRadius: '20px', zIndex: 11, pointerEvents: 'none',
-                    background: 'linear-gradient(to bottom, transparent 60%, rgba(7,11,20,0.85) 100%)',
+                    background: 'linear-gradient(to bottom, transparent 60%, rgba(6,16,15,0.85) 100%)',
                   }} />
 
                   {/* Corner accent lines */}
@@ -240,7 +240,7 @@ export default function HeroSection() {
                 {/* Name label at bottom */}
                 <div className="hero-portrait-label">
                   <span className="font-syne font-bold text-sm" style={{ color: '#F0F4FF' }}>Kartikey Kumar Tripathi</span>
-                  <span className="font-outfit text-xs" style={{ color: '#60A5FA' }}>GenAI Engineer · Backend Developer</span>
+                  <span className="font-outfit text-xs" style={{ color: '#2DD4BF' }}>Data Analyst · Python & SQL</span>
                 </div>
               </div>
             </div>
@@ -255,14 +255,14 @@ export default function HeroSection() {
       >
         <div className="grid grid-cols-3 gap-4 max-w-2xl">
           {[
-            { value: '1+',    label: 'Internship',   sublabel: 'Experience',    color: '#60A5FA' },
-            { value: '10+',   label: 'Projects',     sublabel: 'Built',         color: '#22D3EE' },
+            { value: '1+',    label: 'Internship',   sublabel: 'Experience',    color: '#2DD4BF' },
+            { value: '14',    label: 'Projects',     sublabel: 'Built',          color: '#34D399' },
             { value: '∞',     label: 'Always',       sublabel: 'Learning',      color: '#A78BFA' },
           ].map((s) => (
             <div
               key={s.label}
               className="glass-card-static p-5 flex flex-col"
-              style={{ background: 'rgba(12,18,32,0.85)', border: '1px solid rgba(255,255,255,0.07)' }}
+              style={{ background: 'rgba(10,24,22,0.85)', border: '1px solid rgba(255,255,255,0.07)' }}
             >
               <span
                 className="font-syne font-bold text-3xl leading-none mb-1.5"

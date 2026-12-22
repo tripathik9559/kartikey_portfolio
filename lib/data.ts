@@ -4,7 +4,7 @@ export const personalInfo = {
   name: 'Kartikey Kumar Tripathi',
   shortName: 'KKT',
   initials: 'KKT',
-  role: 'GenAI Engineer & Software Developer',
+  role: 'Aspiring Data Analyst',
   email: 'tripathik9559@gmail.com',
   phone: '+91-7393840171',
   linkedin: 'https://www.linkedin.com/in/kartikey-kumar-tripathi-92912b29b',
@@ -12,38 +12,44 @@ export const personalInfo = {
   location: 'Lucknow, Uttar Pradesh, India',
   available: true,
   bio: [
-    'B.Tech Computer Science student (2022–2026) at BBDNIIT with hands-on experience in Python, Django, PostgreSQL, Docker, and cloud deployment. Interned at Softpro India and received "Best Project" recognition.',
-    'Focused on backend engineering and currently expanding into Generative AI and intelligent software systems.',
+    'Computer Science graduate (B.Tech, 2022–2026) from BBDNIIT working with SQL, Python, Excel and Power BI. Interned at Softpro India and received "Best Project" recognition.',
+    'I build data pipelines, clean data, calculate KPIs and design dashboards that turn raw records into business insights.',
   ],
   summary:
-    'Computer Science student with hands-on experience in Python, Django, PostgreSQL, Docker, and cloud deployment. Skilled in backend development, FastAPI, database design, debugging, testing, and software engineering fundamentals. Passionate about solving real-world problems using software and AI-driven solutions.',
+    'Computer Science graduate with hands-on expertise in Data Analysis, SQL, Python, Excel and Power BI: ETL pipelines, data cleaning, KPI calculation and BI dashboards.',
 };
 
 export const stats = [
   { value: '1',      label: 'Internship',          sublabel: 'Softpro India · Best Project Award' },
-  { value: '11',     label: 'GitHub Repos',         sublabel: 'Real projects & experiments'        },
-  { value: '7.3',    label: 'CGPA',                 sublabel: 'B.Tech CSE · BBDNIIT'               },
+  { value: '14',     label: 'Projects',             sublabel: 'Data, web & more'        },
+  { value: '7.19',    label: 'CGPA',                 sublabel: 'B.Tech CSE · BBDNIIT'               },
 ];
 
 // ─── Work Experience ───────────────────────────────────────────────
 export const experience = [
   {
-    role:     'Software Development Intern',
+    role:     'Software Development Trainee',
     company:  'Softpro India Computer Technologies Pvt. Ltd.',
     period:   'March 2024 – November 2024',
     location: 'India',
     award:    'Best Project Recognition',
     bullets: [
-      'Developed backend modules using Python and SQL for automation and data processing.',
-      'Contributed to debugging, testing, and optimisation of software components to improve performance and reliability.',
-      'Collaborated with team members during development and troubleshooting activities to deliver efficient software solutions.',
-      'Received "Best Project" recognition for contribution, execution, and overall project performance.',
+      'Automated data extraction and cleaning with Python and SQL, reducing manual reporting effort by 30%.',
+      'Wrote and optimised SQL queries, views and validation checks to maintain data integrity and speed up report generation.',
+      'Collaborated with cross-functional team members to understand business data requirements and deliver solutions on time.',
+      'Received "Best Project" recognition for contribution, code quality and end-to-end execution.',
     ],
   },
 ];
 
 // ─── Certifications ────────────────────────────────────────────────
 export const certifications = [
+  {
+    title:    'SQL (Advanced)',
+    issuer:   'HackerRank',
+    period:   'Sep 2026',
+    desc:     'Advanced SQL certification. Verify: hackerrank.com/certificates/ec953a14d00c',
+  },
   {
     title:    'Python Programming Internship',
     issuer:   'CORIZO (Mood Indigo – IIT Bombay)',
@@ -58,7 +64,7 @@ export const education = [
     degree:  'B.Tech in Computer Science & Engineering',
     school:  'Babu Banarasi Das Northern India Institute of Technology (BBDNIIT)',
     period:  '2022 – 2026',
-    grade:   'CGPA: 7.3',
+    grade:   'CGPA: 7.19',
   },
   {
     degree:  'Intermediate (Class XII)',
@@ -76,49 +82,26 @@ export const education = [
 
 // ─── Career Timeline (right panel) ─────────────────────────────────
 export const careerTimeline = [
-  {
-    year:     '2022',
-    title:    'Started B.Tech CSE',
-    subtitle: 'BBDNIIT, Lucknow',
-    color:    '#3B82F6',
-  },
-  {
-    year:     '2023',
-    title:    'Python & Django',
-    subtitle: 'Backend Development',
-    color:    '#06B6D4',
-  },
-  {
-    year:     '2023',
-    title:    'Artistic Avenue',
-    subtitle: 'First full-stack project',
-    color:    '#8B5CF6',
-  },
-  {
-    year:     '2024',
-    title:    'Internship @ Softpro India',
-    subtitle: 'Best Project Award 🏆',
-    color:    '#10B981',
-  },
-  {
-    year:     '2024',
-    title:    'Generative AI & Agents',
-    subtitle: 'LLMs · RAG · LangChain',
-    color:    '#F59E0B',
-  },
+  { year: '2022', title: 'Started B.Tech CSE', subtitle: 'BBDNIIT, Lucknow', color: '#14B8A6' },
+  { year: 'Mar–Nov 2024', title: 'Internship @ Softpro India', subtitle: 'Data extraction & cleaning · Best Project', color: '#10B981' },
+  { year: 'Jul–Aug 2025', title: 'Python Internship', subtitle: 'CORIZO', color: '#8B5CF6' },
+  { year: 'Apr 2026', title: 'IPL & Stock Analysis', subtitle: 'First data projects on GitHub', color: '#F59E0B' },
+  { year: 'Jul 2026', title: 'Library Management', subtitle: 'MySQL schema & report views', color: '#14B8A6' },
+  { year: 'Sep 2026', title: 'SQL (Advanced) + Olist', subtitle: 'HackerRank · E-commerce analytics', color: '#10B981' },
+  { year: 'Oct 2026', title: 'Call Center Analytics', subtitle: 'Python · MySQL · Power BI', color: '#8B5CF6' },
 ];
 
 // ─── Current Focus ──────────────────────────────────────────────────
 export const currentFocus = {
-  title:       'Generative AI Engineering',
-  description: 'Learning LLM applications, prompt engineering, RAG pipelines, LangChain, OpenAI APIs and AI-powered software systems.',
-  tags:        ['LangChain', 'OpenAI APIs', 'Prompt Engineering', 'RAG', 'Vector Databases', 'LLM Applications'],
+  title:       'Data Analytics',
+  description: 'Strengthening SQL, exploratory data analysis, data cleaning and visualisation with Python.',
+  tags:        ['SQL', 'Power BI', 'Excel', 'Pandas', 'Data Cleaning'],
 };
 
 // ─── GitHub Stats (real: 11 repositories) ──────────────────────────
 // NOTE: Connect GitHub API (https://api.github.com/users/tripathik9559) for live data
 export const githubStats = {
-  repositories: 11,
+  repositories: 21,
   // Commit count & contributions: fetch from GitHub API — do NOT use fake numbers
   // API: GET https://api.github.com/users/tripathik9559/repos
   note: 'Connect GitHub API for live commit/contribution counts',
@@ -126,51 +109,45 @@ export const githubStats = {
 
 // ─── Learning Progress ─────────────────────────────────────────────
 export const learningProgress = [
-  { skill: 'Python',           pct: 90, color: '#3776AB'  },
-  { skill: 'SQL',              pct: 90, color: '#06B6D4'  },
-  { skill: 'Django / FastAPI', pct: 85, color: '#44B78B'  },
-  { skill: 'Generative AI',    pct: 70, color: '#EC4899'  },
-  { skill: 'RAG Systems',      pct: 65, color: '#8B5CF6'  },
-  { skill: 'LangChain',        pct: 55, color: '#10B981'  },
+  { skill: 'SQL',      pct: 90, color: '#10B981' },
+  { skill: 'Python',   pct: 85, color: '#3776AB' },
+  { skill: 'Excel',    pct: 80, color: '#10B981' },
+  { skill: 'Pandas',   pct: 75, color: '#8B5CF6' },
+  { skill: 'Power BI', pct: 70, color: '#F59E0B' },
+  { skill: 'DAX',      pct: 60, color: '#EC4899' },
 ];
 
 // ─── Skills (from resume — 100% accurate) ──────────────────────────
 export const skills = {
   'Programming Languages': {
     icon:  'code',
-    color: '#3B82F6',
-    glow:  'rgba(59,130,246,0.15)',
-    items: ['Python', 'SQL', 'HTML', 'CSS', 'JavaScript'],
+    color: '#14B8A6',
+    glow:  'rgba(20,184,166,0.15)',
+    items: ['Python (Pandas, NumPy)', 'SQL (Joins, CTEs, Window Functions)'],
   },
-  'Frameworks & Technologies': {
+  'Data Analysis & Visualisation': {
     icon:  'layers',
-    color: '#06B6D4',
-    glow:  'rgba(6,182,212,0.15)',
-    items: ['Django', 'FastAPI', 'Docker'],
+    color: '#10B981',
+    glow:  'rgba(16,185,129,0.15)',
+    items: ['Excel (Pivot, XLOOKUP, SUMIFS)', 'Power BI', 'Power Query', 'DAX', 'Data Cleaning', 'Data Visualisation', 'KPI Analysis', 'ETL'],
   },
   'Databases': {
     icon:  'database',
     color: '#8B5CF6',
     glow:  'rgba(139,92,246,0.15)',
-    items: ['PostgreSQL', 'MySQL', 'SQLite'],
+    items: ['MySQL', 'PostgreSQL', 'Relational Modelling', 'Query Optimisation'],
   },
   'Tools & Platforms': {
     icon:  'wrench',
     color: '#10B981',
     glow:  'rgba(16,185,129,0.15)',
-    items: ['Git / GitHub', 'VS Code', 'Railway Cloud', 'Gunicorn', 'Render'],
+    items: ['Git', 'GitHub', 'VS Code'],
   },
   'Core CS Concepts': {
     icon:  'brain',
     color: '#F59E0B',
     glow:  'rgba(245,158,11,0.15)',
-    items: ['DSA', 'OOP', 'DBMS', 'Operating Systems', 'Computer Networks', 'SDLC'],
-  },
-  'AI & GenAI (Learning)': {
-    icon:  'sparkles',
-    color: '#EC4899',
-    glow:  'rgba(236,72,153,0.15)',
-    items: ['Prompt Engineering', 'RAG Systems', 'AI Agents', 'LangChain', 'OpenAI APIs', 'LLM Applications'],
+    items: ['Statistics', 'Data Validation', 'Relational Architecture'],
   },
 };
 
@@ -206,193 +183,116 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug:  'college-exam-platform',
-    title: 'College Examination Platform',
-    tagline:
-      'Online examination system with AI proctoring, role-based access, and automated result generation',
-    description:
-      'A complete online examination platform built for institutional use. Supports student authentication with face-capture login, examination management, AI-assisted proctoring, automated result processing, and administrative controls. Deployed live on Render using Docker.',
-    longDescription:
-      'A production-ready online examination management system developed to digitise the complete exam workflow — from student login with face verification to automated result generation. The platform supports multi-role access (Admin, Teacher, Student), a question bank, timed online exams, answer-key upload, and Redis-powered session management. Containerised with Docker and deployed live on Render.',
-    status:    'Completed',
-    techStack: ['Python', 'Django', 'PostgreSQL', 'Redis', 'Docker', 'Gunicorn', 'JavaScript', 'HTML/CSS'],
-    category:  'Full-Stack',
-    github:    'https://github.com/tripathik9559/College-exam-platform',
-    liveDemo:  'https://college-exam-platform-1.onrender.com/',
-    featured:  true,
-    year:      2026,
-    role:      'Backend Developer',
-    problem:
-      'Manual examination workflows in colleges are time-consuming, error-prone, and difficult to scale. Paper-based exams offer no real-time monitoring, slow result processing, and no way to prevent malpractice remotely.',
-    solution:
-      'A web-based platform where admins configure question banks, teachers upload answer keys and schedule exams, and students log in with face-capture verification. Exams are auto-timed, auto-graded, and results are generated instantly after submission.',
-    contribution: [
-      'Full backend architecture using Django and PostgreSQL',
-      'Redis-based session management for secure exam flows',
-      'Face-capture login and AI proctoring integration',
-      'Docker containerisation and Render deployment',
-      'Role-based access control for Admin, Teacher, Student',
-    ],
-    architecture:
-      'Django MVT architecture with PostgreSQL as the primary database and Redis for session management and caching. Docker Compose orchestrates all services (web, db, redis). Gunicorn serves the Django app. Deployed on Render cloud. Face-capture login uses browser camera API with server-side verification.',
+    slug:  'olist-ecommerce-analytics',
+    title: 'E-Commerce Sales & Customer Analytics',
+    tagline: 'Sales, customer and delivery analysis of the Brazilian Olist marketplace dataset',
+    description: 'Analysis of the public Olist e-commerce dataset (Kaggle): revenue trend, top categories and states, repeat customers and delivery delays, using SQL and Python.',
+    longDescription: 'Five related Olist tables (orders, order items, products, customers and category translation) are joined with SQL and pre-merged with Pandas to answer business questions about sales, customers and delivery. The repository also includes Excel and Power BI build guides.',
+    status: 'Completed',
+    techStack: ['SQL', 'MySQL', 'Python', 'Pandas', 'Excel', 'Power BI'],
+    category: 'Data Analysis',
+    github: 'https://github.com/tripathik9559/olist-ecommerce-analytics',
+    liveDemo: null,
+    featured: true,
+    year: 2026,
+    role: 'Data Analyst',
+    problem: 'How is revenue trending, which categories and states drive it, do customers come back, and are orders delivered on time?',
+    solution: 'Designed a five-table schema, wrote business queries in SQL and built a cleaning script that merges the tables and adds revenue and delivery-delay columns.',
+    contribution: ['Schema design for five related tables', 'Business queries using joins, CTEs and ranking', 'Data cleaning and feature columns in Pandas'],
     challenges: [
-      'Implementing real-time face-capture login verification that works reliably across different browsers and lighting conditions.',
-      'Designing a secure exam session system using Redis so timed exams survive page refreshes without exposing answer data to the client.',
-      'Setting up Docker Compose to orchestrate Django + PostgreSQL + Redis + Gunicorn together with correct environment variable management for Render deployment.',
+      'Olist gives a new customer_id for every order, so repeat customers must be counted with customer_unique_id.',
+      'Keeping only delivered orders with valid dates before measuring delivery delay.',
     ],
-    learnings: [
-      'Deep understanding of Django session management and Redis integration for stateful exam workflows.',
-      'Docker Compose multi-service orchestration and the difference between development and production containerisation.',
-      'How to design secure exam flows that prevent cheating at the application layer — not just the UI layer.',
-    ],
-    features: [
-      'Face-capture login verification (AI proctoring)',
-      'Multi-role access: Admin / Teacher / Student',
-      'Online timed examinations with auto-submit',
-      'Answer-key upload by teachers',
-      'Automated result generation & display',
-      'Redis-powered session management',
-      'Docker containerised deployment',
-      'Live on Render cloud',
-    ],
+    learnings: ['Choosing the correct grain before aggregating', 'Difference between repeat customer rate and retention rate'],
+    features: ['Monthly revenue trend', 'Category and state revenue', 'One-time vs repeat customers', 'Delivery time and delay analysis'],
     metrics: [
-      { label: 'Deployment',   value: 'Live ✅'       },
-      { label: 'Backend',      value: 'Django + Redis' },
-      { label: 'User Roles',   value: '3'             },
+      { label: 'Delivered orders', value: '96,470' },
+      { label: 'Item revenue',     value: 'R$ 13.2M' },
+      { label: 'Repeat customers', value: '3.0%' },
+      { label: 'Avg delivery',     value: '12 days' },
     ],
   },
 
   {
-    slug:  'ai-train-traffic-control',
-    title: 'AI Train Traffic Control',
-    tagline:
-      'AI-assisted railway traffic management system for throughput optimisation and conflict detection',
-    description:
-      'An AI-powered railway traffic management and decision support platform designed to optimise train scheduling, route allocation, congestion prediction, conflict detection, and railway network operational efficiency.',
-    longDescription:
-      'A research-backed backend system for intelligent railway operations. The platform models the railway network to detect scheduling conflicts, predict congestion, and generate AI-assisted decisions for train movement. Includes simulation workflows, a structured database schema for railway operations, and a backend API for decision-support modules. Currently under active development.',
-    status:    'In Progress',
-    techStack: ['Python', 'Django', 'MySQL', 'AI/ML', 'Optimisation Algorithms', 'Data Visualisation'],
-    category:  'AI/ML',
-    github:    'https://github.com/tripathik9559/AI-Train-Traffic-Control',
-    liveDemo:  null,
-    featured:  true,
-    year:      2026,
-    role:      'Backend Developer & Research Contributor',
-    problem:
-      'Railway networks face chronic scheduling conflicts, cascading delays, and inefficient route allocation due to manual decision-making. Real-time optimisation requires processing multiple constraints simultaneously — track occupancy, speed limits, platform availability, and passenger demand.',
-    solution:
-      'An AI-assisted decision-support backend that models the railway network as a constraint graph, detects conflicts in scheduling, and recommends optimal train movements. Simulation workflows allow operators to test scenarios before applying decisions to live operations.',
-    contribution: [
-      'Backend development using Django',
-      'Database design and API development',
-      'Traffic scheduling logic integration',
-      'System architecture collaboration',
-    ],
-    contributionNote: 'Machine Learning models were developed collaboratively with team members.',
-    architecture:
-      'Django backend with MySQL database storing railway topology, train schedules, and conflict logs. Optimisation layer using Python-based constraint algorithms. Backend API serves decision recommendations to a dashboard frontend. Simulation engine replicates network state for scenario testing.',
+    slug:  'call-center-performance-analytics',
+    title: 'Call Center Performance Analytics',
+    tagline: 'Finding where and why calls are abandoned, on about 60K synthetic call records',
+    description: 'End-to-end analysis with Python and SQL on a synthetic call center dataset: data cleaning, KPIs (abandon rate, SLA, FCR, CSAT) and staffing recommendations.',
+    longDescription: 'The dataset is synthetic (generated in Python, since real call center data is private), so the findings demonstrate the method, not real-world results. The pipeline cleans messy raw records, computes KPIs, loads them into MySQL and provides views and a guide for Power BI.',
+    status: 'Completed',
+    techStack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'MySQL', 'Power BI'],
+    category: 'Data Analysis',
+    github: 'https://github.com/tripathik9559/call-center-performance-analytics',
+    liveDemo: null,
+    featured: true,
+    year: 2026,
+    role: 'Data Analyst',
+    problem: 'Where and why are customers being lost through abandoned calls and low satisfaction, and what should operations change?',
+    solution: 'Cleaned the raw records, defined KPIs consistently, analysed them by hour, weekday, queue and agent tenure, and turned the results into staffing recommendations.',
+    contribution: ['Data cleaning pipeline with a cleaning report', 'MySQL schema, analysis queries and views', 'KPI analysis, charts and recommendations'],
     challenges: [
-      'Modelling a complex railway network with all scheduling constraints (track segments, platform capacity, speed zones) as a solvable optimisation problem.',
-      'Designing a simulation engine that accurately replicates network state without requiring physical sensor integration during development.',
-      'Building AI-driven decision modules that generate human-understandable recommendations rather than opaque algorithmic outputs.',
+      'Handling duplicate records, inconsistent labels, negative handle times and invalid CSAT scores.',
+      'Keeping KPI definitions identical across Python and SQL.',
     ],
-    learnings: [
-      'Applied operations research and constraint satisfaction to a real infrastructure problem — significantly harder than textbook examples.',
-      'How to design decision-support systems where AI assists operators rather than replacing them — trust and explainability are critical.',
-      'Database schema design for time-series operational data (train positions, schedules, conflict events) in MySQL.',
-    ],
-    features: [
-      'Railway network graph modelling',
-      'Conflict detection & scheduling optimisation',
-      'Congestion & delay prediction',
-      'AI-driven decision-support modules',
-      'Simulation engine for scenario testing',
-      'Operations dashboard backend API',
-      'Database schema for railway operations',
-    ],
+    learnings: ['Defining KPIs before charting them', 'Turning findings into specific operational actions'],
+    features: ['13 SQL business queries', 'Abandon rate by hour and weekday', 'First contact resolution by queue', 'Handle time by agent tenure'],
     metrics: [
-      { label: 'Status',   value: 'In Progress' },
-      { label: 'Role',     value: 'Backend Dev' },
-      { label: 'Domain',   value: 'AI + Railways' },
+      { label: 'Calls (synthetic)', value: '59,976' },
+      { label: 'Abandon rate',      value: '5.1%' },
+      { label: 'SLA (20s)',         value: '63.1%' },
+      { label: 'FCR',               value: '75.2%' },
     ],
   },
 
   {
-    slug:  'artistic-avenue',
-    title: 'Artistic Avenue',
-    tagline:
-      'Django-based online art marketplace connecting artists with buyers',
-    description:
-      'A full-featured online art marketplace built with Django where artists create profiles, upload and manage artwork listings, and buyers can browse and purchase creative work — all through a clean, role-based platform.',
-    longDescription:
-      'Artistic Avenue is a Django-powered digital marketplace that solves a real problem for independent artists — visibility and monetisation. The platform supports two primary user roles (Artist and Buyer), artwork listings with image uploads, product browsing by category, and a full admin portal for management. Built as a complete full-stack project from scratch.',
-    status:    'Completed',
-    techStack: ['Python', 'Django', 'SQLite', 'JavaScript', 'HTML', 'CSS'],
-    category:  'Full-Stack',
-    github:    'https://github.com/tripathik9559/Artistic_Avenue',
-    liveDemo:  'https://artistic-avenue.onrender.com/',
-    featured:  true,
-    year:      2023,
-    role:      'Full-Stack Developer',
-    problem:
-      'Independent artists lack affordable and straightforward platforms to showcase and sell original artwork. Existing marketplaces have high commissions, complex interfaces, and are not focused on independent creators.',
-    solution:
-      'A dedicated art marketplace where artists sign up, build a profile, and list artwork with images and descriptions. Buyers browse by category, view artist profiles, and connect directly. Admins manage the platform through Django admin portal.',
-    contribution: [
-      'Full-stack development from database design to frontend templates',
-      'Multi-role authentication system (Artist / Buyer)',
-      'Artwork listing with image upload and category browsing',
-      'Django admin portal configuration for platform management',
-    ],
-    architecture:
-      'Django MVT architecture. SQLite database for development (designed to be PostgreSQL-ready). Django file storage handles media uploads. Django built-in auth with role separation between Artist and Buyer. Category-based browsing using Django ORM QuerySets with filter chaining.',
-    challenges: [
-      'Designing a multi-role system where Artists and Buyers have separate dashboards, permissions, and workflows within Django\'s single authentication framework.',
-      'Handling image upload, storage, and serving efficiently with Django\'s MEDIA_ROOT and MEDIA_URL configuration.',
-      'Building a complete marketplace experience (browse → view → contact/purchase) without a JavaScript frontend framework — pure HTML/CSS/JS.',
-    ],
-    learnings: [
-      'Full product development lifecycle — from idea to a working, deployed Django application.',
-      'Django media file handling and the difference between static files and user-uploaded media.',
-      'How marketplace UX differs from informational websites — discovery, trust signals, and profile pages are critical.',
-    ],
-    features: [
-      'Artist registration & profile pages',
-      'Artwork listings with image upload',
-      'Category-based browsing',
-      'Buyer and Artist role separation',
-      'Django admin portal for management',
-      'Artwork detail pages',
-      'Responsive layout',
-    ],
-    metrics: [
-      { label: 'Framework', value: 'Django'      },
-      { label: 'Type',      value: 'Marketplace' },
-      { label: 'Status',    value: 'Completed'   },
-    ],
+    slug:  'library-management-system',
+    title: 'Advanced Library Management System',
+    tagline: 'MySQL-first library system with reports built on SQL views',
+    description: 'A 3NF MySQL database with stored procedures, triggers, views and indexes powering circulation, inventory and fine reports.',
+    longDescription: 'Circulation rules such as issue limits, fines and stock counts are enforced inside MySQL using procedures, triggers and functions. SQL views feed the dashboard and reports, and a live web dashboard presents the results. The free hosting can take 30 to 50 seconds to wake up.',
+    status: 'Completed',
+    techStack: ['MySQL', 'SQL', 'Python', 'Chart.js'],
+    category: 'Data Analysis',
+    github: 'https://github.com/tripathik9559/CityLibrary-Advanced-Library-Management-System',
+    liveDemo: 'https://citylibrary-lms.netlify.app/',
+    featured: true,
+    year: 2026,
+    role: 'SQL & Python Developer',
+    problem: 'Library transactions need to stay consistent, and staff need daily circulation and inventory reports.',
+    solution: 'Designed a normalised schema, moved business rules into the database and built analytical SQL views for the reports.',
+    contribution: ['3NF schema design', 'Stored procedures, triggers, views and indexes', 'Data validation rules and report views'],
+    challenges: ['Preventing inconsistent issue and return transactions.', 'Calculating overdue fines reliably.'],
+    learnings: ['Putting data rules in the database', 'Designing views for reporting'],
+    features: ['Book catalogue and member issue', 'Overdue fine calculation', 'Most-borrowed and overdue reports', 'Audit log with triggers'],
+    metrics: [ { label: 'Schema', value: '3NF' }, { label: 'SQL views', value: '9' }, { label: 'Procedures', value: '4' } ],
   },
 ];
 
 // ─── Archive Projects ───────────────────────────────────────────────
 export const archiveProjects = [
+  { name: 'E-Commerce Sales & Customer Analytics', stack: 'MySQL, Python, Pandas', year: 2026, category: 'Data Analysis', github: 'https://github.com/tripathik9559/olist-ecommerce-analytics' },
+  { name: 'Call Center Performance Analytics', stack: 'Python, MySQL, Power BI', year: 2026, category: 'Data Analysis', github: 'https://github.com/tripathik9559/call-center-performance-analytics' },
+  { name: 'Advanced Library Management System', stack: 'MySQL, SQL, Python', year: 2026, category: 'Data Analysis', github: 'https://github.com/tripathik9559/CityLibrary-Advanced-Library-Management-System' },
+  { name: 'IPL Data Analysis', stack: 'Python, Pandas, Matplotlib', year: 2026, category: 'Data Analysis', github: 'https://github.com/tripathik9559/IPL-Data-Analysis' },
+  { name: 'Stock Price Prediction', stack: 'Python, Pandas, Scikit-learn', year: 2026, category: 'Data Analysis', github: 'https://github.com/tripathik9559/Stock-Price-Prediction' },
   { name: 'Taskflow Team Manager',      stack: 'Node.js, Express, MySQL',            year: 2024, category: 'Full-Stack',       github: 'https://github.com/tripathik9559/taskflow-team-task-manager' },
-  { name: 'Stock Price Prediction',     stack: 'Python, Pandas, Linear Regression',  year: 2024, category: 'Data Analysis',    github: 'https://github.com/tripathik9559/Stock-Price-Prediction' },
-  { name: 'IPL Data Analysis',          stack: 'Python, Pandas, Matplotlib',         year: 2023, category: 'Data Analysis',    github: 'https://github.com/tripathik9559/IPL-Data-Analysis' },
   { name: 'Smart Object Detection',     stack: 'Python, OpenCV',                     year: 2025, category: 'Computer Vision',  github: 'https://github.com/tripathik9559/Smart-Object-Detection' },
   { name: 'AI Honeypot Scam Detection', stack: 'Python, BERT, LLM',                 year: 2026, category: 'AI/ML',            github: 'https://github.com/tripathik9559/ai-honeypot-scam-detection' },
   { name: 'eSEHAT-NABHA',              stack: 'JavaScript, HTML, CSS',              year: 2023, category: 'Frontend',         github: 'https://github.com/tripathik9559/eSEHAT-NABHA' },
   { name: 'JOB_PORTAL',                stack: 'HTML, CSS, JavaScript',              year: 2023, category: 'Frontend',         github: 'https://github.com/tripathik9559/JOB_PORTAL' },
   { name: 'Prototype Frontend',         stack: 'HTML, CSS, JavaScript',              year: 2023, category: 'Frontend',         github: 'https://github.com/tripathik9559/prototype-frontend' },
+  { name: 'AI Train Traffic Control', stack: 'Python, Django, MySQL', year: 2026, category: 'AI/ML', github: 'https://github.com/tripathik9559/AI-Train-Traffic-Control' },
+  { name: 'Artistic Avenue', stack: 'Python, Django, SQLite', year: 2023, category: 'Full-Stack', github: 'https://github.com/tripathik9559/Artistic_Avenue' },
+  { name: 'College Examination Platform', stack: 'Python, Django, PostgreSQL', year: 2026, category: 'Full-Stack', github: 'https://github.com/tripathik9559/College-exam-platform' },
 ];
 
 // ─── Tech stack icons (orbit animation) ────────────────────────────
 export const techStackIcons = [
   { label: 'Py',  color: '#3776AB', glow: '55,118,171', title: 'Python'     },
-  { label: 'Dj',  color: '#44B78B', glow: '68,183,139', title: 'Django'     },
-  { label: 'PG',  color: '#336791', glow: '51,103,145', title: 'PostgreSQL' },
-  { label: 'Dk',  color: '#2496ED', glow: '36,150,237', title: 'Docker'     },
-  { label: 'Nj',  color: '#339933', glow: '51,153,51',  title: 'Node.js'    },
+  { label: 'SQL', color: '#10B981', glow: '16,185,129',  title: 'SQL'        },
+  { label: 'Pd',  color: '#8B5CF6', glow: '139,92,246', title: 'Pandas'     },
+  { label: 'Np',  color: '#2496ED', glow: '36,150,237', title: 'NumPy'      },
+  { label: 'Plt', color: '#10B981', glow: '16,185,129', title: 'Matplotlib' },
 ];
 
 // ─── Navigation ─────────────────────────────────────────────────────
@@ -445,86 +345,6 @@ export const extendedProjects: Project[] = [
       'Importance of schema validation before deployment',
       'Rapid full-stack development under deadline pressure',
       'Railway deployment and environment variable management',
-    ],
-    screenshots: [],
-  },
-  {
-    slug:        'stock-price-prediction',
-    title:       'Stock Price Prediction',
-    tagline:     'ML model to forecast stock prices using historical data',
-    description: 'A data science project that uses Linear Regression and historical stock market data to predict future stock prices. Built with Python, Pandas for data wrangling, and Matplotlib for visualisation.',
-    longDescription: 'This project explores the fundamentals of supervised machine learning applied to financial data. Historical stock price data is cleaned, processed, and fed into a Linear Regression model to forecast future closing prices. The project includes data visualisation of trends, prediction plots, and model evaluation metrics.',
-    category:    'Data Analysis',
-    status:      'Completed',
-    year:        2024,
-    role:        'Data Analyst / ML Developer',
-    techStack:   ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Linear Regression'],
-    github:      'https://github.com/tripathik9559/Stock-Price-Prediction',
-    liveDemo:    null,
-    featured:    false,
-    highlights:  [
-      'Linear Regression model trained on historical OHLCV data',
-      'Data cleaning and feature engineering with Pandas',
-      'Prediction vs actual price visualisation with Matplotlib',
-      'Model evaluation using MAE and RMSE metrics',
-    ],
-    problemStatement: 'Financial analysts need quick insight into stock price trends without expensive tools.',
-    solution:         'Built an accessible Python-based prediction pipeline that cleans real stock data, trains a regression model, and plots predictions clearly.',
-    contributions:    [
-      'Data collection and preprocessing pipeline',
-      'Feature engineering from raw OHLCV data',
-      'Linear Regression model training and evaluation',
-      'Visualisation of predictions vs actual prices',
-    ],
-    challenges: [
-      'Handling missing and inconsistent financial data',
-      'Choosing the right features to avoid overfitting',
-      'Interpreting model accuracy in a volatile domain',
-    ],
-    learnings: [
-      'Practical understanding of supervised ML on real data',
-      'Importance of feature selection in time-series prediction',
-      'Financial data preprocessing techniques',
-    ],
-    screenshots: [],
-  },
-  {
-    slug:        'ipl-data-analysis',
-    title:       'IPL Data Analysis',
-    tagline:     'Exploratory analysis of IPL cricket data with visualisations',
-    description: 'An exploratory data analysis (EDA) project on Indian Premier League cricket match data. Uses Python, Pandas, and Matplotlib to uncover team performance trends, top batsmen/bowlers, and match outcome patterns.',
-    longDescription: 'Using multiple seasons of IPL match and delivery data, this project performs deep exploratory analysis to surface meaningful insights. Key analyses include win percentage by team, top run scorers, economy rates, venue impact on match outcomes, and season-wise performance comparisons — all presented through clear visualisations.',
-    category:    'Data Analysis',
-    status:      'Completed',
-    year:        2023,
-    role:        'Data Analyst',
-    techStack:   ['Python', 'Pandas', 'Matplotlib', 'Seaborn', 'NumPy', 'Jupyter Notebook'],
-    github:      'https://github.com/tripathik9559/IPL-Data-Analysis',
-    liveDemo:    null,
-    featured:    false,
-    highlights:  [
-      'Multi-season IPL dataset analysis with Pandas',
-      'Team win percentage and performance trend charts',
-      'Top batsmen and bowlers by season visualisation',
-      'Venue and toss impact analysis',
-    ],
-    problemStatement: 'Cricket fans and analysts want data-backed insights about IPL performance beyond basic scorecards.',
-    solution:         'Built a comprehensive EDA notebook with 15+ visualisations covering team, player, and venue-level insights from raw match data.',
-    contributions:    [
-      'Dataset loading, cleaning and merging multiple CSVs',
-      'Aggregation queries for team and player stats',
-      'Matplotlib and Seaborn chart generation',
-      'Insight documentation in Jupyter Notebook',
-    ],
-    challenges: [
-      'Merging ball-by-ball data with match metadata accurately',
-      'Handling inconsistent team name spellings across seasons',
-      'Designing charts that communicate clearly without clutter',
-    ],
-    learnings: [
-      'Advanced Pandas groupby and aggregation techniques',
-      'Effective data storytelling through visualisation',
-      'Working with multi-file real-world datasets',
     ],
     screenshots: [],
   },
@@ -620,7 +440,7 @@ export const extendedProjects: Project[] = [
     role:        'Frontend Developer',
     techStack:   ['JavaScript', 'HTML5', 'CSS3', 'Responsive Design', 'DOM Manipulation'],
     github:      'https://github.com/tripathik9559/eSEHAT-NABHA',
-    liveDemo:    null,
+    liveDemo:    'https://nabha-telemedicine.netlify.app',
     featured:    false,
     highlights:  [
       'Multi-page healthcare portal with consistent layout system',
@@ -660,7 +480,7 @@ export const extendedProjects: Project[] = [
     role:        'Frontend Developer',
     techStack:   ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'LocalStorage'],
     github:      'https://github.com/tripathik9559/JOB_PORTAL',
-    liveDemo:    null,
+    liveDemo:    'https://tripathik9559.github.io/JOB_PORTAL/',
     featured:    false,
     highlights:  [
       'Job listing cards with category and location filters',
@@ -728,4 +548,256 @@ export const extendedProjects: Project[] = [
     ],
     screenshots: [],
   },
+  {
+    slug:  'college-exam-platform',
+    title: 'College Examination Platform',
+    tagline:
+      'Online examination system with AI proctoring, role-based access, and automated result generation',
+    description:
+      'A complete online examination platform built for institutional use. Supports student authentication with face-capture login, examination management, AI-assisted proctoring, automated result processing, and administrative controls. Deployed live on Render using Docker.',
+    longDescription:
+      'A production-ready online examination management system developed to digitise the complete exam workflow — from student login with face verification to automated result generation. The platform supports multi-role access (Admin, Teacher, Student), a question bank, timed online exams, answer-key upload, and Redis-powered session management. Containerised with Docker and deployed live on Render.',
+    status:    'Completed',
+    techStack: ['Python', 'Django', 'PostgreSQL', 'Redis', 'Docker', 'Gunicorn', 'JavaScript', 'HTML/CSS'],
+    category:  'Full-Stack',
+    github:    'https://github.com/tripathik9559/College-exam-platform',
+    liveDemo:  'https://college-exam-platform-1.onrender.com/',
+    featured:  false,
+    year:      2026,
+    role:      'Backend Developer',
+    problem:
+      'Manual examination workflows in colleges are time-consuming, error-prone, and difficult to scale. Paper-based exams offer no real-time monitoring, slow result processing, and no way to prevent malpractice remotely.',
+    solution:
+      'A web-based platform where admins configure question banks, teachers upload answer keys and schedule exams, and students log in with face-capture verification. Exams are auto-timed, auto-graded, and results are generated instantly after submission.',
+    contribution: [
+      'Full backend architecture using Django and PostgreSQL',
+      'Redis-based session management for secure exam flows',
+      'Face-capture login and AI proctoring integration',
+      'Docker containerisation and Render deployment',
+      'Role-based access control for Admin, Teacher, Student',
+    ],
+    architecture:
+      'Django MVT architecture with PostgreSQL as the primary database and Redis for session management and caching. Docker Compose orchestrates all services (web, db, redis). Gunicorn serves the Django app. Deployed on Render cloud. Face-capture login uses browser camera API with server-side verification.',
+    challenges: [
+      'Implementing real-time face-capture login verification that works reliably across different browsers and lighting conditions.',
+      'Designing a secure exam session system using Redis so timed exams survive page refreshes without exposing answer data to the client.',
+      'Setting up Docker Compose to orchestrate Django + PostgreSQL + Redis + Gunicorn together with correct environment variable management for Render deployment.',
+    ],
+    learnings: [
+      'Deep understanding of Django session management and Redis integration for stateful exam workflows.',
+      'Docker Compose multi-service orchestration and the difference between development and production containerisation.',
+      'How to design secure exam flows that prevent cheating at the application layer — not just the UI layer.',
+    ],
+    features: [
+      'Face-capture login verification (AI proctoring)',
+      'Multi-role access: Admin / Teacher / Student',
+      'Online timed examinations with auto-submit',
+      'Answer-key upload by teachers',
+      'Automated result generation & display',
+      'Redis-powered session management',
+      'Docker containerised deployment',
+      'Live on Render cloud',
+    ],
+    metrics: [
+      { label: 'Deployment',   value: 'Live ✅'       },
+      { label: 'Backend',      value: 'Django + Redis' },
+      { label: 'User Roles',   value: '3'             },
+    ],
+  },
+  {
+    slug:  'ai-train-traffic-control',
+    title: 'AI Train Traffic Control',
+    tagline:
+      'AI-assisted railway traffic management system for throughput optimisation and conflict detection',
+    description:
+      'An AI-powered railway traffic management and decision support platform designed to optimise train scheduling, route allocation, congestion prediction, conflict detection, and railway network operational efficiency.',
+    longDescription:
+      'A research-backed backend system for intelligent railway operations. The platform models the railway network to detect scheduling conflicts, predict congestion, and generate AI-assisted decisions for train movement. Includes simulation workflows, a structured database schema for railway operations, and a backend API for decision-support modules. Currently under active development.',
+    status:    'In Progress',
+    techStack: ['Python', 'Django', 'MySQL', 'AI/ML', 'Optimisation Algorithms', 'Data Visualisation'],
+    category:  'AI/ML',
+    github:    'https://github.com/tripathik9559/AI-Train-Traffic-Control',
+    liveDemo:  null,
+    featured:  false,
+    year:      2026,
+    role:      'Backend Developer & Research Contributor',
+    problem:
+      'Railway networks face chronic scheduling conflicts, cascading delays, and inefficient route allocation due to manual decision-making. Real-time optimisation requires processing multiple constraints simultaneously — track occupancy, speed limits, platform availability, and passenger demand.',
+    solution:
+      'An AI-assisted decision-support backend that models the railway network as a constraint graph, detects conflicts in scheduling, and recommends optimal train movements. Simulation workflows allow operators to test scenarios before applying decisions to live operations.',
+    contribution: [
+      'Backend development using Django',
+      'Database design and API development',
+      'Traffic scheduling logic integration',
+      'System architecture collaboration',
+    ],
+    contributionNote: 'Machine Learning models were developed collaboratively with team members.',
+    architecture:
+      'Django backend with MySQL database storing railway topology, train schedules, and conflict logs. Optimisation layer using Python-based constraint algorithms. Backend API serves decision recommendations to a dashboard frontend. Simulation engine replicates network state for scenario testing.',
+    challenges: [
+      'Modelling a complex railway network with all scheduling constraints (track segments, platform capacity, speed zones) as a solvable optimisation problem.',
+      'Designing a simulation engine that accurately replicates network state without requiring physical sensor integration during development.',
+      'Building AI-driven decision modules that generate human-understandable recommendations rather than opaque algorithmic outputs.',
+    ],
+    learnings: [
+      'Applied operations research and constraint satisfaction to a real infrastructure problem — significantly harder than textbook examples.',
+      'How to design decision-support systems where AI assists operators rather than replacing them — trust and explainability are critical.',
+      'Database schema design for time-series operational data (train positions, schedules, conflict events) in MySQL.',
+    ],
+    features: [
+      'Railway network graph modelling',
+      'Conflict detection & scheduling optimisation',
+      'Congestion & delay prediction',
+      'AI-driven decision-support modules',
+      'Simulation engine for scenario testing',
+      'Operations dashboard backend API',
+      'Database schema for railway operations',
+    ],
+    metrics: [
+      { label: 'Status',   value: 'In Progress' },
+      { label: 'Role',     value: 'Backend Dev' },
+      { label: 'Domain',   value: 'AI + Railways' },
+    ],
+  },
+  {
+    slug:  'artistic-avenue',
+    title: 'Artistic Avenue',
+    tagline:
+      'Django-based online art marketplace connecting artists with buyers',
+    description:
+      'A full-featured online art marketplace built with Django where artists create profiles, upload and manage artwork listings, and buyers can browse and purchase creative work — all through a clean, role-based platform.',
+    longDescription:
+      'Artistic Avenue is a Django-powered digital marketplace that solves a real problem for independent artists — visibility and monetisation. The platform supports two primary user roles (Artist and Buyer), artwork listings with image uploads, product browsing by category, and a full admin portal for management. Built as a complete full-stack project from scratch.',
+    status:    'Completed',
+    techStack: ['Python', 'Django', 'SQLite', 'JavaScript', 'HTML', 'CSS'],
+    category:  'Full-Stack',
+    github:    'https://github.com/tripathik9559/Artistic_Avenue',
+    liveDemo:  'https://artistic-avenue.onrender.com/',
+    featured:  false,
+    year:      2023,
+    role:      'Full-Stack Developer',
+    problem:
+      'Independent artists lack affordable and straightforward platforms to showcase and sell original artwork. Existing marketplaces have high commissions, complex interfaces, and are not focused on independent creators.',
+    solution:
+      'A dedicated art marketplace where artists sign up, build a profile, and list artwork with images and descriptions. Buyers browse by category, view artist profiles, and connect directly. Admins manage the platform through Django admin portal.',
+    contribution: [
+      'Full-stack development from database design to frontend templates',
+      'Multi-role authentication system (Artist / Buyer)',
+      'Artwork listing with image upload and category browsing',
+      'Django admin portal configuration for platform management',
+    ],
+    architecture:
+      'Django MVT architecture. SQLite database for development (designed to be PostgreSQL-ready). Django file storage handles media uploads. Django built-in auth with role separation between Artist and Buyer. Category-based browsing using Django ORM QuerySets with filter chaining.',
+    challenges: [
+      'Designing a multi-role system where Artists and Buyers have separate dashboards, permissions, and workflows within Django\'s single authentication framework.',
+      'Handling image upload, storage, and serving efficiently with Django\'s MEDIA_ROOT and MEDIA_URL configuration.',
+      'Building a complete marketplace experience (browse → view → contact/purchase) without a JavaScript frontend framework — pure HTML/CSS/JS.',
+    ],
+    learnings: [
+      'Full product development lifecycle — from idea to a working, deployed Django application.',
+      'Django media file handling and the difference between static files and user-uploaded media.',
+      'How marketplace UX differs from informational websites — discovery, trust signals, and profile pages are critical.',
+    ],
+    features: [
+      'Artist registration & profile pages',
+      'Artwork listings with image upload',
+      'Category-based browsing',
+      'Buyer and Artist role separation',
+      'Django admin portal for management',
+      'Artwork detail pages',
+      'Responsive layout',
+    ],
+    metrics: [
+      { label: 'Framework', value: 'Django'      },
+      { label: 'Type',      value: 'Marketplace' },
+      { label: 'Status',    value: 'Completed'   },
+    ],
+  },
+  {
+    slug:        'stock-price-prediction',
+    title:       'Stock Price Prediction',
+    tagline:     'ML model to forecast stock prices using historical data',
+    description: 'A data science project that uses Linear Regression and historical stock market data to predict future stock prices. Built with Python, Pandas for data wrangling, and Matplotlib for visualisation.',
+    longDescription: 'This project explores the fundamentals of supervised machine learning applied to financial data. Historical stock price data is cleaned, processed, and fed into a Linear Regression model to forecast future closing prices. The project includes data visualisation of trends, prediction plots, and model evaluation metrics.',
+    category:    'Data Analysis',
+    status:      'Completed',
+    year:        2026,
+    role:        'Data Analyst / ML Developer',
+    techStack:   ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Linear Regression'],
+    github:      'https://github.com/tripathik9559/Stock-Price-Prediction',
+    liveDemo:    null,
+    featured:    false,
+    highlights:  [
+      'Linear Regression model trained on historical OHLCV data',
+      'Data cleaning and feature engineering with Pandas',
+      'Prediction vs actual price visualisation with Matplotlib',
+      'Model evaluation using MAE and RMSE metrics',
+    ],
+    problemStatement: 'Financial analysts need quick insight into stock price trends without expensive tools.',
+    solution:         'Built an accessible Python-based prediction pipeline that cleans real stock data, trains a regression model, and plots predictions clearly.',
+    contributions:    [
+      'Data collection and preprocessing pipeline',
+      'Feature engineering from raw OHLCV data',
+      'Linear Regression model training and evaluation',
+      'Visualisation of predictions vs actual prices',
+    ],
+    challenges: [
+      'Handling missing and inconsistent financial data',
+      'Choosing the right features to avoid overfitting',
+      'Interpreting model accuracy in a volatile domain',
+    ],
+    learnings: [
+      'Practical understanding of supervised ML on real data',
+      'Importance of feature selection in time-series prediction',
+      'Financial data preprocessing techniques',
+    ],
+    screenshots: [],
+  },
+  {
+    slug:        'ipl-data-analysis',
+    title:       'IPL Data Analysis',
+    tagline:     'Exploratory analysis of IPL cricket data with visualisations',
+    description: 'An exploratory data analysis (EDA) project on Indian Premier League cricket match data. Uses Python, Pandas, and Matplotlib to uncover team performance trends, top batsmen/bowlers, and match outcome patterns.',
+    longDescription: 'Using multiple seasons of IPL match and delivery data, this project performs deep exploratory analysis to surface meaningful insights. Key analyses include win percentage by team, top run scorers, economy rates, venue impact on match outcomes, and season-wise performance comparisons — all presented through clear visualisations.',
+    category:    'Data Analysis',
+    status:      'Completed',
+    year:        2026,
+    role:        'Data Analyst',
+    techStack:   ['Python', 'Pandas', 'Matplotlib', 'Seaborn', 'NumPy', 'Jupyter Notebook'],
+    github:      'https://github.com/tripathik9559/IPL-Data-Analysis',
+    liveDemo:    null,
+    featured:    false,
+    highlights:  [
+      'Multi-season IPL dataset analysis with Pandas',
+      'Team win percentage and performance trend charts',
+      'Top batsmen and bowlers by season visualisation',
+      'Venue and toss impact analysis',
+    ],
+    problemStatement: 'Cricket fans and analysts want data-backed insights about IPL performance beyond basic scorecards.',
+    solution:         'Built a comprehensive EDA notebook with 15+ visualisations covering team, player, and venue-level insights from raw match data.',
+    contributions:    [
+      'Dataset loading, cleaning and merging multiple CSVs',
+      'Aggregation queries for team and player stats',
+      'Matplotlib and Seaborn chart generation',
+      'Insight documentation in Jupyter Notebook',
+    ],
+    challenges: [
+      'Merging ball-by-ball data with match metadata accurately',
+      'Handling inconsistent team name spellings across seasons',
+      'Designing charts that communicate clearly without clutter',
+    ],
+    learnings: [
+      'Advanced Pandas groupby and aggregation techniques',
+      'Effective data storytelling through visualisation',
+      'Working with multi-file real-world datasets',
+    ],
+    screenshots: [],
+  },
 ];
+// Live demo URL for a repository link (used by the archive tables)
+export function liveFor(github: string | null | undefined): string | null {
+  const match = [...projects, ...extendedProjects].find(
+    (p) => p.github?.toLowerCase() === github?.toLowerCase(),
+  );
+  return match?.liveDemo ?? null;
+}

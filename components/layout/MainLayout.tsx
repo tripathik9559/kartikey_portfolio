@@ -38,9 +38,9 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
         <header
           className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-4 py-3 transition-all duration-300"
           style={{
-            background: scrolled ? 'rgba(7,11,20,0.95)' : 'transparent',
+            background: scrolled ? 'rgba(6,16,15,0.95)' : 'transparent',
             backdropFilter: scrolled ? 'blur(20px)' : 'none',
-            borderBottom: scrolled ? '1px solid rgba(59,130,246,0.1)' : 'none',
+            borderBottom: scrolled ? '1px solid rgba(20,184,166,0.1)' : 'none',
           }}
         >
           {/* Logo */}
@@ -48,8 +48,8 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
             <div
               className="w-8 h-8 rounded-lg flex items-center justify-center text-white font-syne font-bold text-xs"
               style={{
-                background: 'linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)',
-                boxShadow: '0 0 12px rgba(59,130,246,0.4)',
+                background: 'linear-gradient(135deg, #14B8A6 0%, #0F766E 100%)',
+                boxShadow: '0 0 12px rgba(20,184,166,0.4)',
               }}
             >
               KKT
@@ -88,14 +88,14 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
             <div
               className="w-14 h-14 rounded-2xl flex items-center justify-center text-white font-syne font-bold text-xl mx-auto mb-3"
               style={{
-                background: 'linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)',
-                boxShadow: '0 0 30px rgba(59,130,246,0.5)',
+                background: 'linear-gradient(135deg, #14B8A6 0%, #0F766E 100%)',
+                boxShadow: '0 0 30px rgba(20,184,166,0.5)',
               }}
             >
               KKT
             </div>
             <p className="text-center font-outfit text-sm" style={{ color: '#64748B' }}>
-              GenAI Engineer & Software Developer
+              Aspiring Data Analyst
             </p>
           </div>
 
@@ -160,7 +160,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
         {/* Mobile footer */}
         <footer
           className="py-6 px-4 text-center"
-          style={{ borderTop: '1px solid rgba(59,130,246,0.1)' }}
+          style={{ borderTop: '1px solid rgba(20,184,166,0.1)' }}
         >
           <p className="font-outfit text-sm" style={{ color: '#4B5E7A' }}>
             © 2024 Kartikey Kumar Tripathi. All rights reserved.

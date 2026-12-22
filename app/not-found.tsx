@@ -10,7 +10,7 @@ export default function NotFound() {
       >
         <p
           className="font-mono text-7xl font-bold mb-4"
-          style={{ color: 'rgba(59,130,246,0.15)', letterSpacing: '-0.04em' }}
+          style={{ color: 'rgba(20,184,166,0.15)', letterSpacing: '-0.04em' }}
         >
           404
         </p>

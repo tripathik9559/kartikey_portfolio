@@ -7,28 +7,28 @@ import { personalInfo, stats, experience } from '@/lib/data';
 const capabilityCards = [
   {
     icon: Server,
-    title: 'Backend Development',
+    title: 'Data Analysis',
     description:
-      'Building production Django and FastAPI backends with PostgreSQL, Redis, Docker, and Gunicorn. Deployed real apps on Render and Railway Cloud.',
-    tags: ['Django', 'FastAPI', 'PostgreSQL', 'Redis', 'Docker'],
-    color: '#3B82F6',
-    glow: 'rgba(59,130,246,0.15)',
+      'Cleaning, merging and exploring datasets with Python, Pandas and NumPy to answer clear questions.',
+    tags: ['Python', 'Pandas', 'NumPy', 'EDA', 'Data Cleaning'],
+    color: '#14B8A6',
+    glow: 'rgba(20,184,166,0.15)',
   },
   {
     icon: Brain,
-    title: 'Generative AI (Learning)',
+    title: 'Data Visualisation',
     description:
-      'Exploring LLM applications, RAG pipelines, AI agents with LangChain, and OpenAI API integrations — building towards intelligent autonomous systems.',
-    tags: ['LLM Apps', 'RAG Systems', 'AI Agents', 'LangChain', 'OpenAI APIs'],
+      'Turning results into readable charts and simple dashboards with Power BI, Excel and Matplotlib.',
+    tags: ['Power BI', 'DAX', 'Excel', 'Matplotlib'],
     color: '#10A37F',
     glow: 'rgba(16,163,127,0.15)',
   },
   {
     icon: Code2,
-    title: 'Software Engineering',
+    title: 'SQL & Databases',
     description:
-      'Strong CS fundamentals: DSA, OOP, DBMS, OS, Computer Networks, SDLC. Writes clean, debuggable, and maintainable production code.',
-    tags: ['Python', 'Node.js', 'Git', 'DSA', 'OOP', 'SDLC'],
+      'Working with relational data in PostgreSQL and MySQL, backed by DBMS fundamentals and application development experience.',
+    tags: ['SQL', 'PostgreSQL', 'MySQL', 'DBMS', 'Git'],
     color: '#8B5CF6',
     glow: 'rgba(139,92,246,0.15)',
   },
@@ -39,7 +39,7 @@ export default function AboutSection() {
     <section
       id="about"
       className="px-8 xl:px-14 2xl:px-20 py-20"
-      style={{ borderTop: '1px solid rgba(59,130,246,0.07)' }}
+      style={{ borderTop: '1px solid rgba(20,184,166,0.07)' }}
     >
       <AnimatedSection className="mb-12">
         <span className="section-tag mb-4">About</span>
@@ -59,7 +59,7 @@ export default function AboutSection() {
 
             <blockquote
               className="pl-4 py-1 font-outfit text-sm italic"
-              style={{ borderLeft: '3px solid rgba(59,130,246,0.5)', color: '#60A5FA' }}
+              style={{ borderLeft: '3px solid rgba(20,184,166,0.5)', color: '#2DD4BF' }}
             >
               "Received Best Project recognition during my internship at Softpro India — March to November 2024."
             </blockquote>
@@ -84,7 +84,7 @@ export default function AboutSection() {
                 {experience[0].company}
               </p>
               <p className="font-outfit text-xs mt-0.5" style={{ color: '#64748B' }}>
-                {experience[0].period} · Backend development, Python, SQL automation
+                {experience[0].period} · Python, SQL, automation & data processing
               </p>
             </div>
           </div>
@@ -92,8 +92,8 @@ export default function AboutSection() {
           {/* Real stat strip */}
           <div className="grid grid-cols-3 gap-3 mt-6">
             {stats.map((s) => (
-              <div key={s.label} className="glass-card p-4 text-center" style={{ background: 'rgba(12,18,32,0.85)', border: '1px solid rgba(59,130,246,0.15)' }}>
-                <span className="font-syne font-bold text-2xl block mb-1" style={{ color: '#60A5FA', textShadow: '0 0 16px rgba(96,165,250,0.5)' }}>
+              <div key={s.label} className="glass-card p-4 text-center" style={{ background: 'rgba(10,24,22,0.85)', border: '1px solid rgba(20,184,166,0.15)' }}>
+                <span className="font-syne font-bold text-2xl block mb-1" style={{ color: '#2DD4BF', textShadow: '0 0 16px rgba(45,212,191,0.5)' }}>
                   {s.value}
                 </span>
                 <span className="font-outfit text-sm font-semibold block" style={{ color: '#CBD5E1' }}>

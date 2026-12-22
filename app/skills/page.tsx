@@ -13,21 +13,22 @@ const iconMap: Record<string, LucideIcon> = {
 };
 
 const categoryMeta: Record<string, { lucide: LucideIcon; accent: string }> = {
-  'Programming Languages':     { lucide: Code,     accent: '#3B82F6' },
-  'Frameworks & Technologies': { lucide: Layers,   accent: '#06B6D4' },
+  'Programming Languages':     { lucide: Code,     accent: '#14B8A6' },
+  'Data Analysis & Visualisation': { lucide: Layers,   accent: '#10B981' },
   'Databases':                 { lucide: Database, accent: '#8B5CF6' },
   'Tools & Platforms':         { lucide: Wrench,   accent: '#10B981' },
   'Core CS Concepts':          { lucide: BookOpen, accent: '#F59E0B' },
-  'AI & GenAI (Learning)':     { lucide: Sparkles, accent: '#EC4899' },
+  'Analytics Practice':          { lucide: Sparkles, accent: '#EC4899' },
 };
 
 const learningJourney = [
-  { year: '2023', title: 'Python & Programming Fundamentals', desc: 'Core Python, OOP, problem solving, data structures and software development fundamentals.' },
-  { year: '2023', title: 'Django Backend Development',        desc: 'Built backend applications using Django, REST APIs, authentication systems and database integration.' },
-  { year: '2024', title: 'Database & Backend Engineering',    desc: 'Worked with PostgreSQL, MySQL, API design, optimization, deployment and production backend concepts.' },
-  { year: '2024', title: 'Internship & Real-World Development', desc: 'Collaborated on software projects, debugging, testing, automation and backend development during internship.' },
-  { year: '2025', title: 'AI & Intelligent Systems', desc: 'Built my first basic AI/ML project —  — which sparked a genuine interest in intelligent systems and made me realize this is the direction I want to grow in.' },
-  { year: '2026', title: 'Generative AI Engineering', desc: 'That experience led me to intentionally choose GenAI engineering as my career path. Now actively building with LLMs, RAG pipelines, LangChain and OpenAI APIs to create AI-powered software.' },
+  { year: '2022', title: 'B.Tech in Computer Science', desc: 'Started at BBDNIIT, Lucknow: programming, databases and statistics foundations.' },
+  { year: 'Mar–Nov 2024', title: 'Internship at Softpro India', desc: 'Automated data extraction and cleaning with Python and SQL. Received Best Project recognition.' },
+  { year: 'Jul–Aug 2025', title: 'Python Programming Internship', desc: 'CORIZO: Python fundamentals, logic building and project work.' },
+  { year: 'Apr 2026', title: 'First Data Projects', desc: 'IPL match analysis and a stock price project with Pandas and Matplotlib.' },
+  { year: 'Jul 2026', title: 'SQL and Databases', desc: 'Library system with 3NF schema, views, procedures and triggers in MySQL.' },
+  { year: 'Sep 2026', title: 'Advanced SQL and E-Commerce Analytics', desc: 'HackerRank SQL (Advanced) and analysis of the Olist dataset.' },
+  { year: 'Oct 2026', title: 'Call Center Analytics', desc: 'Data cleaning, KPIs and dashboard design with Python, MySQL and Power BI.' },
 ];
 
 export default function SkillsPage() {
@@ -39,11 +40,11 @@ export default function SkillsPage() {
 
         {/* ── Hero ── */}
         <div className="relative px-8 xl:px-14 pt-12 pb-14 overflow-hidden"
-          style={{ borderBottom: '1px solid rgba(59,130,246,0.08)' }}>
+          style={{ borderBottom: '1px solid rgba(20,184,166,0.08)' }}>
           <div className="absolute inset-0 grid-bg pointer-events-none" style={{ opacity: 0.6 }} />
           <div className="absolute pointer-events-none" style={{
             top: '-40%', right: '-10%', width: '60%', height: '200%',
-            background: 'radial-gradient(ellipse,rgba(59,130,246,0.1) 0%,transparent 65%)',
+            background: 'radial-gradient(ellipse,rgba(20,184,166,0.1) 0%,transparent 65%)',
           }} />
           <div className="relative" style={{ zIndex: 1 }}>
             <AnimatedSection>
@@ -80,8 +81,8 @@ export default function SkillsPage() {
                   <AnimatedSection key={category} delay={i * 80} direction="up">
                     <div className="rounded-2xl p-6 h-full group transition-all duration-300 cursor-default"
                       style={{
-                        background: 'rgba(12,18,32,0.75)',
-                        border: '1px solid rgba(59,130,246,0.1)',
+                        background: 'rgba(10,24,22,0.75)',
+                        border: '1px solid rgba(20,184,166,0.1)',
                         position: 'relative', overflow: 'hidden',
                       }}>
                       <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl pointer-events-none"
@@ -125,13 +126,13 @@ export default function SkillsPage() {
             <AnimatedSection className="mb-8">
               <h2 className="font-syne font-bold text-2xl mb-1" style={{ color: '#F0F4FF' }}>Learning Journey</h2>
               <p className="font-outfit text-sm" style={{ color: '#475569' }}>
-                How I progressed from first-year student to building production systems.
+                How I moved from a CS student to data analytics.
               </p>
             </AnimatedSection>
 
             <div className="relative">
               <div className="absolute left-5 top-2 bottom-2" style={{
-                width: 1, background: 'linear-gradient(180deg,rgba(59,130,246,0.5) 0%,rgba(59,130,246,0.05) 100%)',
+                width: 1, background: 'linear-gradient(180deg,rgba(20,184,166,0.5) 0%,rgba(20,184,166,0.05) 100%)',
               }} />
               <div className="space-y-5">
                 {learningJourney.map((item, i) => (
@@ -139,17 +140,17 @@ export default function SkillsPage() {
                     <div className="flex gap-5 items-start">
                       <div className="relative flex-shrink-0" style={{ width: 40 }}>
                         <div className="w-10 h-10 rounded-full flex items-center justify-center"
-                          style={{ background: 'rgba(59,130,246,0.1)', border: '2px solid rgba(59,130,246,0.35)', boxShadow: '0 0 10px rgba(59,130,246,0.2)' }}>
-                          <span className="font-mono font-bold text-xs" style={{ color: '#60A5FA' }}>
+                          style={{ background: 'rgba(20,184,166,0.1)', border: '2px solid rgba(20,184,166,0.35)', boxShadow: '0 0 10px rgba(20,184,166,0.2)' }}>
+                          <span className="font-mono font-bold text-xs" style={{ color: '#2DD4BF' }}>
                             {String(i + 1).padStart(2, '0')}
                           </span>
                         </div>
                       </div>
                       <div className="flex-1 rounded-xl p-4"
-                        style={{ background: 'rgba(12,18,32,0.6)', border: '1px solid rgba(59,130,246,0.08)' }}>
+                        style={{ background: 'rgba(10,24,22,0.6)', border: '1px solid rgba(20,184,166,0.08)' }}>
                         <div className="flex items-center gap-3 mb-1.5">
                           <span className="font-mono text-xs px-2 py-0.5 rounded"
-                            style={{ background: 'rgba(59,130,246,0.1)', color: '#60A5FA', border: '1px solid rgba(59,130,246,0.2)' }}>
+                            style={{ background: 'rgba(20,184,166,0.1)', color: '#2DD4BF', border: '1px solid rgba(20,184,166,0.2)' }}>
                             {item.year}
                           </span>
                           <h3 className="font-syne font-semibold text-base" style={{ color: '#F0F4FF' }}>{item.title}</h3>
@@ -171,13 +172,13 @@ export default function SkillsPage() {
               <div className="space-y-3">
                 {education.map((edu, i) => (
                   <div key={i} className="rounded-xl p-5"
-                    style={{ background: 'rgba(12,18,32,0.7)', border: '1px solid rgba(59,130,246,0.1)' }}>
+                    style={{ background: 'rgba(10,24,22,0.7)', border: '1px solid rgba(20,184,166,0.1)' }}>
                     <p className="font-syne font-semibold text-sm mb-0.5" style={{ color: '#F0F4FF' }}>{edu.degree}</p>
-                    <p className="font-outfit text-xs mb-1" style={{ color: '#60A5FA' }}>{edu.school}</p>
+                    <p className="font-outfit text-xs mb-1" style={{ color: '#2DD4BF' }}>{edu.school}</p>
                     <div className="flex items-center gap-3">
                       <span className="font-mono text-xs" style={{ color: '#475569' }}>{edu.period}</span>
                       <span className="font-outfit text-xs px-2 py-0.5 rounded"
-                        style={{ background: 'rgba(59,130,246,0.08)', color: '#60A5FA', border: '1px solid rgba(59,130,246,0.15)' }}>
+                        style={{ background: 'rgba(20,184,166,0.08)', color: '#2DD4BF', border: '1px solid rgba(20,184,166,0.15)' }}>
                         {edu.grade}
                       </span>
                     </div>
@@ -232,23 +233,23 @@ export default function SkillsPage() {
           {/* ── Currently Exploring ── */}
           <AnimatedSection>
             <div className="rounded-2xl p-8 relative overflow-hidden"
-              style={{ background: 'linear-gradient(135deg,rgba(59,130,246,0.08),rgba(6,182,212,0.05))', border: '1px solid rgba(59,130,246,0.15)' }}>
+              style={{ background: 'linear-gradient(135deg,rgba(20,184,166,0.08),rgba(16,185,129,0.05))', border: '1px solid rgba(20,184,166,0.15)' }}>
               <div className="absolute inset-0 grid-bg pointer-events-none" style={{ opacity: 0.3, backgroundSize: '30px 30px' }} />
               <div className="relative z-10 flex items-start justify-between gap-8 flex-wrap">
                 <div>
                   <div className="section-tag mb-3">Currently Exploring</div>
                   <h3 className="font-syne font-bold text-xl mb-2" style={{ color: '#F0F4FF' }}>
-                    Generative AI Engineering
+                    Data Analytics
                   </h3>
                   <p className="font-outfit text-sm max-w-lg" style={{ color: '#64748B' }}>
-                    Learning LLM applications, prompt engineering, RAG pipelines, LangChain, OpenAI APIs and AI-powered software systems.
+                    Strengthening SQL, exploratory data analysis, data cleaning and visualisation with Python.
                   </p>
                 </div>
                 <div className="flex flex-col gap-3">
                   <div className="flex flex-wrap gap-2">
-                    {['LangChain', 'OpenAI APIs', 'Prompt Engineering', 'RAG', 'Vector Databases', 'LLM Applications'].map((tag) => (
+                    {['SQL', 'Pandas', 'EDA', 'Data Cleaning', 'Data Visualisation'].map((tag) => (
                       <span key={tag} className="px-3 py-1.5 rounded-lg text-sm font-outfit"
-                        style={{ background: 'rgba(59,130,246,0.1)', border: '1px solid rgba(59,130,246,0.2)', color: '#93C5FD' }}>
+                        style={{ background: 'rgba(20,184,166,0.1)', border: '1px solid rgba(20,184,166,0.2)', color: '#99F6E4' }}>
                         {tag}
                       </span>
                     ))}

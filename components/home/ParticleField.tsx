@@ -23,7 +23,7 @@ export default function ParticleField() {
 
     let animId: number;
     const particles: Particle[] = [];
-    const COLORS = ['59,130,246', '6,182,212', '139,92,246'];
+    const COLORS = ['20,184,166', '16,185,129', '139,92,246'];
 
     const resize = () => {
       canvas.width  = canvas.offsetWidth;

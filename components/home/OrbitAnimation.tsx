@@ -10,7 +10,7 @@ export default function OrbitAnimation() {
 
       {/* Ambient glow */}
       <div className="absolute inset-0 rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(circle at 50% 50%, rgba(59,130,246,0.12) 0%, rgba(6,182,212,0.06) 40%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(circle at 50% 50%, rgba(20,184,166,0.12) 0%, rgba(16,185,129,0.06) 40%, transparent 70%)' }} />
 
       {/* Outer orbit ring */}
       <div className="orbit-ring orbit-ring-outer"
@@ -72,19 +72,19 @@ export default function OrbitAnimation() {
           position: 'absolute',
           inset: 0,
           borderRadius: '50%',
-          background: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(6,182,212,0.15))',
+          background: 'linear-gradient(135deg, rgba(20,184,166,0.2), rgba(16,185,129,0.15))',
           alignItems: 'center',
           justifyContent: 'center',
           flexDirection: 'column',
           zIndex: 10,
         }}>
-          <span className="font-syne font-bold text-3xl" style={{ color: '#60A5FA' }}>KK</span>
-          <span className="font-outfit text-xs mt-1" style={{ color: '#60A5FA', opacity: 0.6 }}>Add photo.jpg</span>
+          <span className="font-syne font-bold text-3xl" style={{ color: '#2DD4BF' }}>KK</span>
+          <span className="font-outfit text-xs mt-1" style={{ color: '#2DD4BF', opacity: 0.6 }}>Add photo.jpg</span>
         </div>
 
         {/* Inner glow */}
         <div className="absolute inset-0 rounded-full"
-          style={{ background: 'radial-gradient(circle at 35% 35%, rgba(96,165,250,0.15) 0%, transparent 60%)', zIndex: 11, pointerEvents: 'none' }} />
+          style={{ background: 'radial-gradient(circle at 35% 35%, rgba(45,212,191,0.15) 0%, transparent 60%)', zIndex: 11, pointerEvents: 'none' }} />
       </div>
 
       {/* Orbit path sparkle dots */}
@@ -95,10 +95,10 @@ export default function OrbitAnimation() {
         const y = Math.sin(rad) * r * 0.3;
         return (
           <div key={deg} className="absolute rounded-full"
-            style={{ width: 3, height: 3, background: '#60A5FA', opacity: 0.35,
+            style={{ width: 3, height: 3, background: '#2DD4BF', opacity: 0.35,
               top: '50%', left: '50%',
               transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`,
-              boxShadow: '0 0 4px #60A5FA' }} />
+              boxShadow: '0 0 4px #2DD4BF' }} />
         );
       })}
     </div>

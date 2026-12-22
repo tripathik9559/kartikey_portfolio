@@ -18,7 +18,7 @@ export default function FeaturedProjects() {
     <section
       id="projects"
       className="px-8 xl:px-14 2xl:px-20 py-20"
-      style={{ borderTop: '1px solid rgba(59,130,246,0.07)' }}
+      style={{ borderTop: '1px solid rgba(20,184,166,0.07)' }}
     >
       {/* Header */}
       <AnimatedSection className="flex items-end justify-between mb-12">
@@ -59,10 +59,10 @@ export default function FeaturedProjects() {
                     style={{
                       background:
                         idx === 0
-                          ? 'linear-gradient(135deg,#0D1525 0%,#1E3A5F 100%)'
+                          ? 'linear-gradient(135deg,#0B1A18 0%,#134E4A 100%)'
                           : idx === 1
-                          ? 'linear-gradient(135deg,#0D1525 0%,#1A1535 100%)'
-                          : 'linear-gradient(135deg,#0D1525 0%,#1A2535 100%)',
+                          ? 'linear-gradient(135deg,#0B1A18 0%,#1A1535 100%)'
+                          : 'linear-gradient(135deg,#0B1A18 0%,#1A2535 100%)',
                     }}
                   />
 
@@ -85,12 +85,12 @@ export default function FeaturedProjects() {
                     <div
                       className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 group-hover:scale-110"
                       style={{
-                        background: 'rgba(59,130,246,0.12)',
-                        border: '1px solid rgba(59,130,246,0.25)',
-                        boxShadow: '0 0 30px rgba(59,130,246,0.15)',
+                        background: 'rgba(20,184,166,0.12)',
+                        border: '1px solid rgba(20,184,166,0.25)',
+                        boxShadow: '0 0 30px rgba(20,184,166,0.15)',
                       }}
                     >
-                      <Icon size={28} style={{ color: '#60A5FA' }} />
+                      <Icon size={28} style={{ color: '#2DD4BF' }} />
                     </div>
                   </div>
 

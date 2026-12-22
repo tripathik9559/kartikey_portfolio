@@ -16,7 +16,7 @@ import {
 import type { GitHubUser, GitHubRepo } from '@/lib/github';
 
 /* ─── tiny section header ─── */
-function PanelSection({ icon: Icon, title, color = '#60A5FA' }: { icon: LucideIcon; title: string; color?: string }) {
+function PanelSection({ icon: Icon, title, color = '#2DD4BF' }: { icon: LucideIcon; title: string; color?: string }) {
   return (
     <div className="flex items-center gap-2 mb-3">
       <div className="w-6 h-6 rounded-md flex items-center justify-center"
@@ -78,7 +78,7 @@ export default function RightPanel() {
           </span>
         </div>
       </div>
-      <div className="mx-4 mb-3" style={{ height: 1, background: 'rgba(59,130,246,0.1)' }} />
+      <div className="mx-4 mb-3" style={{ height: 1, background: 'rgba(20,184,166,0.1)' }} />
 
       {/* ── Scrollable body ── */}
       <div className="flex-1 overflow-y-auto px-4 pb-6 space-y-3">
@@ -86,7 +86,7 @@ export default function RightPanel() {
         {/* Current Focus */}
         <div className="insight-card">
           <PanelSection icon={Target} title="Current Focus" />
-          <p className="font-outfit font-semibold text-sm mb-1" style={{ color: '#60A5FA' }}>
+          <p className="font-outfit font-semibold text-sm mb-1" style={{ color: '#2DD4BF' }}>
             {currentFocus.title}
           </p>
           <p className="font-outfit text-xs leading-relaxed mb-3" style={{ color: '#64748B' }}>
@@ -95,7 +95,7 @@ export default function RightPanel() {
           <div className="flex flex-wrap gap-1">
             {currentFocus.tags.map((t) => (
               <span key={t} className="text-xs px-2 py-0.5 rounded font-outfit"
-                style={{ background: 'rgba(59,130,246,0.1)', color: '#93C5FD', border: '1px solid rgba(59,130,246,0.2)' }}>
+                style={{ background: 'rgba(20,184,166,0.1)', color: '#99F6E4', border: '1px solid rgba(20,184,166,0.2)' }}>
                 {t}
               </span>
             ))}
@@ -125,8 +125,8 @@ export default function RightPanel() {
               <div className="grid grid-cols-2 gap-2 mb-3">
                 {repoCount !== null && (
                   <div className="rounded-lg p-2.5 text-center"
-                    style={{ background: 'rgba(59,130,246,0.08)', border: '1px solid rgba(59,130,246,0.15)' }}>
-                    <p className="font-syne font-bold text-lg" style={{ color: '#60A5FA' }}>{repoCount}</p>
+                    style={{ background: 'rgba(20,184,166,0.08)', border: '1px solid rgba(20,184,166,0.15)' }}>
+                    <p className="font-syne font-bold text-lg" style={{ color: '#2DD4BF' }}>{repoCount}</p>
                     <p className="font-outfit text-xs" style={{ color: '#4B5E7A' }}>Repos</p>
                   </div>
                 )}
@@ -149,12 +149,12 @@ export default function RightPanel() {
                     {langs.map(({ lang, count }) => (
                       <span key={lang} className="flex items-center gap-1 text-xs px-2 py-0.5 rounded-full font-outfit"
                         style={{
-                          background: `${LANG_COLORS[lang] ?? '#60A5FA'}15`,
-                          border: `1px solid ${LANG_COLORS[lang] ?? '#60A5FA'}30`,
-                          color: LANG_COLORS[lang] ?? '#60A5FA',
+                          background: `${LANG_COLORS[lang] ?? '#2DD4BF'}15`,
+                          border: `1px solid ${LANG_COLORS[lang] ?? '#2DD4BF'}30`,
+                          color: LANG_COLORS[lang] ?? '#2DD4BF',
                         }}>
                         <span className="w-1.5 h-1.5 rounded-full flex-shrink-0"
-                          style={{ background: LANG_COLORS[lang] ?? '#60A5FA' }} />
+                          style={{ background: LANG_COLORS[lang] ?? '#2DD4BF' }} />
                         {lang} · {count}
                       </span>
                     ))}
@@ -213,7 +213,7 @@ export default function RightPanel() {
                   {i < careerTimeline.length - 1 && (
                     <div className="flex-1 mt-1" style={{
                       width: 1, minHeight: 20,
-                      background: 'linear-gradient(180deg,rgba(59,130,246,0.3),transparent)',
+                      background: 'linear-gradient(180deg,rgba(20,184,166,0.3),transparent)',
                     }} />
                   )}
                 </div>
@@ -268,7 +268,7 @@ export default function RightPanel() {
             <span className="font-syne font-semibold text-xs" style={{ color: '#10B981' }}>Availability</span>
           </div>
           <p className="font-outfit text-xs leading-relaxed" style={{ color: '#64748B' }}>
-            Actively looking for <span style={{ color: '#10B981' }}>internship & full-time</span> opportunities in backend and AI engineering.
+            Actively looking for <span style={{ color: '#10B981' }}>internship & full-time</span> opportunities in data analytics.
           </p>
           <div className="flex flex-wrap gap-1 mt-2">
             {['Internship', 'Full-Time', 'Remote OK', 'Hybrid OK'].map((t) => (
@@ -285,10 +285,10 @@ export default function RightPanel() {
           <PanelSection icon={Sparkles} title="Quick Facts" color="#A78BFA" />
           <div className="grid grid-cols-2 gap-2">
             {[
-              { label: 'CGPA',       value: '7.3',       color: '#A78BFA' },
+              { label: 'CGPA',       value: '7.19',       color: '#A78BFA' },
               { label: 'Internship', value: '1 ✓',       color: '#34D399' },
               { label: 'Graduated', value: '2026',        color: '#FBBF24' },
-              { label: 'Languages', value: 'EN + HI',    color: '#60A5FA' },
+              { label: 'Languages', value: 'EN + HI',    color: '#2DD4BF' },
             ].map((s) => (
               <div key={s.label} className="rounded-lg p-2.5 text-center"
                 style={{ background: `${s.color}10`, border: `1px solid ${s.color}25` }}>

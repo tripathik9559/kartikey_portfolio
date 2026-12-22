@@ -52,7 +52,7 @@ export default function Sidebar() {
       <div className="px-5 pt-6 pb-4">
         <Link href="/" className="flex items-center gap-2 group">
           <div className="w-9 h-9 rounded-lg flex items-center justify-center text-white font-syne font-bold text-sm"
-            style={{ background: 'linear-gradient(135deg,#3B82F6,#1D4ED8)', boxShadow: '0 0 16px rgba(59,130,246,0.4)' }}>
+            style={{ background: 'linear-gradient(135deg,#14B8A6,#0F766E)', boxShadow: '0 0 16px rgba(20,184,166,0.4)' }}>
             KKT
           </div>
           <div className="flex flex-col leading-none">
@@ -62,7 +62,7 @@ export default function Sidebar() {
         </Link>
       </div>
 
-      <div className="mx-4 mb-4" style={{ height: 1, background: 'rgba(59,130,246,0.1)' }} />
+      <div className="mx-4 mb-4" style={{ height: 1, background: 'rgba(20,184,166,0.1)' }} />
 
       {/* Navigation */}
       <nav className="flex-1 px-3 space-y-0.5">

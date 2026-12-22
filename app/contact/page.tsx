@@ -27,9 +27,9 @@ export default function ContactPage() {
       value:    personalInfo.email,
       href:     `mailto:${personalInfo.email}`,
       icon:     Mail,
-      color:    '#3B82F6',
-      bg:       'rgba(59,130,246,0.1)',
-      border:   'rgba(59,130,246,0.25)',
+      color:    '#14B8A6',
+      bg:       'rgba(20,184,166,0.1)',
+      border:   'rgba(20,184,166,0.25)',
       subtext:  'Fastest response',
     },
     {
@@ -61,7 +61,7 @@ export default function ContactPage() {
         {/* ── Page Hero ── */}
         <div
           className="relative px-8 xl:px-14 pt-12 pb-16 overflow-hidden"
-          style={{ borderBottom: '1px solid rgba(59,130,246,0.08)' }}
+          style={{ borderBottom: '1px solid rgba(20,184,166,0.08)' }}
         >
           <div className="absolute inset-0 grid-bg pointer-events-none" style={{ opacity: 0.5 }} />
           {/* Glow */}
@@ -70,7 +70,7 @@ export default function ContactPage() {
             style={{
               bottom: '-20%', right: '-5%',
               width: '50%', height: '160%',
-              background: 'radial-gradient(ellipse, rgba(59,130,246,0.12) 0%, transparent 65%)',
+              background: 'radial-gradient(ellipse, rgba(20,184,166,0.12) 0%, transparent 65%)',
             }}
           />
 
@@ -89,14 +89,14 @@ export default function ContactPage() {
             >
               <path
                 d="M105 15L15 52.5L48 60L57 93L105 15Z"
-                stroke="#3B82F6"
+                stroke="#14B8A6"
                 strokeWidth="1.5"
                 strokeLinejoin="round"
-                fill="rgba(59,130,246,0.08)"
+                fill="rgba(20,184,166,0.08)"
               />
               <path
                 d="M48 60L66 78"
-                stroke="#3B82F6"
+                stroke="#14B8A6"
                 strokeWidth="1"
                 strokeDasharray="4 4"
                 opacity="0.5"
@@ -104,7 +104,7 @@ export default function ContactPage() {
               {/* Dashed trail */}
               <path
                 d="M90 5 Q70 25 50 15"
-                stroke="#06B6D4"
+                stroke="#10B981"
                 strokeWidth="1"
                 strokeDasharray="3 5"
                 fill="none"
@@ -127,7 +127,7 @@ export default function ContactPage() {
                 <span className="gradient-text">Amazing.</span>
               </h1>
               <p className="font-outfit text-base max-w-xl" style={{ color: '#64748B' }}>
-                Open to opportunities, collaborations, AI projects, and software development roles.
+                Open to opportunities, collaborations, data projects, and data analyst roles.
                 Whether you have a project idea or just want to say hi — I'd love to hear from you.
               </p>
             </AnimatedSection>
@@ -143,10 +143,10 @@ export default function ContactPage() {
               </div>
               <div
                 className="flex items-center gap-2 px-3 py-1.5 rounded-full"
-                style={{ background: 'rgba(59,130,246,0.08)', border: '1px solid rgba(59,130,246,0.2)' }}
+                style={{ background: 'rgba(20,184,166,0.08)', border: '1px solid rgba(20,184,166,0.2)' }}
               >
-                <Clock size={11} style={{ color: '#60A5FA' }} />
-                <span className="font-outfit text-xs" style={{ color: '#60A5FA' }}>Usually replies within 24h</span>
+                <Clock size={11} style={{ color: '#2DD4BF' }} />
+                <span className="font-outfit text-xs" style={{ color: '#2DD4BF' }}>Usually replies within 24h</span>
               </div>
               <div
                 className="flex items-center gap-2 px-3 py-1.5 rounded-full"
@@ -230,8 +230,8 @@ export default function ContactPage() {
                 <div
                   className="rounded-xl p-6"
                   style={{
-                    background: 'rgba(12,18,32,0.6)',
-                    border: '1px solid rgba(59,130,246,0.1)',
+                    background: 'rgba(10,24,22,0.6)',
+                    border: '1px solid rgba(20,184,166,0.1)',
                   }}
                 >
                   <h3 className="font-syne font-semibold text-base mb-4" style={{ color: '#F0F4FF' }}>
@@ -239,18 +239,18 @@ export default function ContactPage() {
                   </h3>
                   <div className="space-y-2">
                     {[
-                      'Internship or full-time engineering roles',
-                      'AI / GenAI project collaborations',
-                      'Freelance software development',
+                      'Internship or full-time data analyst roles',
+                      'Data analysis project collaborations',
+                      'Dashboard and reporting work',
                       'Open source contributions',
                       'Technical discussions & mentorship',
                     ].map((item) => (
                       <div key={item} className="flex items-center gap-3">
                         <div
                           className="w-4 h-4 rounded flex items-center justify-center flex-shrink-0"
-                          style={{ background: 'rgba(59,130,246,0.15)' }}
+                          style={{ background: 'rgba(20,184,166,0.15)' }}
                         >
-                          <CheckCircle size={10} style={{ color: '#60A5FA' }} />
+                          <CheckCircle size={10} style={{ color: '#2DD4BF' }} />
                         </div>
                         <span className="font-outfit text-sm" style={{ color: '#64748B' }}>
                           {item}
@@ -267,8 +267,8 @@ export default function ContactPage() {
               <div
                 className="rounded-2xl p-8"
                 style={{
-                  background: 'rgba(12,18,32,0.75)',
-                  border: '1px solid rgba(59,130,246,0.12)',
+                  background: 'rgba(10,24,22,0.75)',
+                  border: '1px solid rgba(20,184,166,0.12)',
                 }}
               >
                 {sent ? (
@@ -317,11 +317,11 @@ export default function ContactPage() {
                             className="w-full px-3 py-2.5 rounded-lg font-outfit text-sm outline-none transition-all"
                             style={{
                               background: 'rgba(255,255,255,0.04)',
-                              border: '1px solid rgba(59,130,246,0.15)',
+                              border: '1px solid rgba(20,184,166,0.15)',
                               color: '#F0F4FF',
                             }}
-                            onFocus={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.5)'; }}
-                            onBlur={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.15)'; }}
+                            onFocus={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.5)'; }}
+                            onBlur={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.15)'; }}
                           />
                         </div>
                         <div>
@@ -337,11 +337,11 @@ export default function ContactPage() {
                             className="w-full px-3 py-2.5 rounded-lg font-outfit text-sm outline-none transition-all"
                             style={{
                               background: 'rgba(255,255,255,0.04)',
-                              border: '1px solid rgba(59,130,246,0.15)',
+                              border: '1px solid rgba(20,184,166,0.15)',
                               color: '#F0F4FF',
                             }}
-                            onFocus={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.5)'; }}
-                            onBlur={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.15)'; }}
+                            onFocus={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.5)'; }}
+                            onBlur={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.15)'; }}
                           />
                         </div>
                       </div>
@@ -360,11 +360,11 @@ export default function ContactPage() {
                           className="w-full px-3 py-2.5 rounded-lg font-outfit text-sm outline-none transition-all"
                           style={{
                             background: 'rgba(255,255,255,0.04)',
-                            border: '1px solid rgba(59,130,246,0.15)',
+                            border: '1px solid rgba(20,184,166,0.15)',
                             color: '#F0F4FF',
                           }}
-                          onFocus={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.5)'; }}
-                          onBlur={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.15)'; }}
+                          onFocus={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.5)'; }}
+                          onBlur={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.15)'; }}
                         />
                       </div>
 
@@ -382,11 +382,11 @@ export default function ContactPage() {
                           className="w-full px-3 py-2.5 rounded-lg font-outfit text-sm outline-none transition-all resize-none"
                           style={{
                             background: 'rgba(255,255,255,0.04)',
-                            border: '1px solid rgba(59,130,246,0.15)',
+                            border: '1px solid rgba(20,184,166,0.15)',
                             color: '#F0F4FF',
                           }}
-                          onFocus={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.5)'; }}
-                          onBlur={(e) => { e.target.style.borderColor = 'rgba(59,130,246,0.15)'; }}
+                          onFocus={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.5)'; }}
+                          onBlur={(e) => { e.target.style.borderColor = 'rgba(20,184,166,0.15)'; }}
                         />
                       </div>
 

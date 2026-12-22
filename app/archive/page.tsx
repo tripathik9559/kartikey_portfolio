@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Github, Search, ExternalLink, ArrowLeft, Filter } from 'lucide-react';
 import MainLayout from '@/components/layout/MainLayout';
 import AnimatedSection from '@/components/ui/AnimatedSection';
-import { projects, extendedProjects } from '@/lib/data';
+import { projects, extendedProjects, liveFor } from '@/lib/data';
 
 // Combine all projects for the archive
 const allArchiveItems = [
@@ -29,7 +29,7 @@ const allArchiveItems = [
   })),
 ];
 
-const CATEGORIES = ['All', 'Full-Stack', 'AI/ML', 'Computer Vision', 'Data Analysis', 'Frontend'];
+const CATEGORIES = ['All', 'Data Analysis', 'Full-Stack', 'AI/ML', 'Computer Vision', 'Frontend'];
 
 export default function ArchivePage() {
   const [query,    setQuery]    = useState('');
@@ -80,7 +80,7 @@ export default function ArchivePage() {
         {/* ── Page Hero ── */}
         <div
           className="relative px-8 xl:px-14 pt-12 pb-14 overflow-hidden"
-          style={{ borderBottom: '1px solid rgba(59,130,246,0.08)' }}
+          style={{ borderBottom: '1px solid rgba(20,184,166,0.08)' }}
         >
           <div className="absolute inset-0 grid-bg pointer-events-none" style={{ opacity: 0.5 }} />
           <div
@@ -104,7 +104,7 @@ export default function ArchivePage() {
                 All Projects
               </h1>
               <p className="font-outfit text-base max-w-xl" style={{ color: '#64748B' }}>
-                Every project I've built — from full-stack platforms and AI systems to data analysis tools and frontend experiments.
+                Every project I've built, with data analytics work first.
               </p>
             </AnimatedSection>
           </div>
@@ -132,17 +132,17 @@ export default function ArchivePage() {
                   onChange={(e) => setQuery(e.target.value)}
                   className="w-full pl-9 pr-4 py-2.5 rounded-lg font-outfit text-sm outline-none transition-all"
                   style={{
-                    background: 'rgba(12,18,32,0.8)',
-                    border: '1px solid rgba(59,130,246,0.15)',
+                    background: 'rgba(10,24,22,0.8)',
+                    border: '1px solid rgba(20,184,166,0.15)',
                     color: '#F0F4FF',
-                    caretColor: '#60A5FA',
+                    caretColor: '#2DD4BF',
                   }}
                   onFocus={(e) => {
-                    e.target.style.borderColor = 'rgba(59,130,246,0.45)';
-                    e.target.style.boxShadow = '0 0 0 3px rgba(59,130,246,0.08)';
+                    e.target.style.borderColor = 'rgba(20,184,166,0.45)';
+                    e.target.style.boxShadow = '0 0 0 3px rgba(20,184,166,0.08)';
                   }}
                   onBlur={(e) => {
-                    e.target.style.borderColor = 'rgba(59,130,246,0.15)';
+                    e.target.style.borderColor = 'rgba(20,184,166,0.15)';
                     e.target.style.boxShadow = 'none';
                   }}
                 />
@@ -157,9 +157,9 @@ export default function ArchivePage() {
                     onClick={() => setCategory(cat)}
                     className="px-3 py-1.5 rounded-lg text-xs font-outfit transition-all duration-200"
                     style={{
-                      background: category === cat ? 'rgba(59,130,246,0.15)' : 'rgba(255,255,255,0.03)',
-                      border: category === cat ? '1px solid rgba(59,130,246,0.4)' : '1px solid rgba(255,255,255,0.06)',
-                      color: category === cat ? '#60A5FA' : '#64748B',
+                      background: category === cat ? 'rgba(20,184,166,0.15)' : 'rgba(255,255,255,0.03)',
+                      border: category === cat ? '1px solid rgba(20,184,166,0.4)' : '1px solid rgba(255,255,255,0.06)',
+                      color: category === cat ? '#2DD4BF' : '#64748B',
                     }}
                   >
                     {cat}
@@ -170,7 +170,7 @@ export default function ArchivePage() {
 
             {/* Result count */}
             <p className="font-outfit text-xs mt-3" style={{ color: '#334155' }}>
-              Showing <span style={{ color: '#60A5FA' }}>{filtered.length}</span> of {allArchiveItems.length} projects
+              Showing <span style={{ color: '#2DD4BF' }}>{filtered.length}</span> of {allArchiveItems.length} projects
             </p>
           </AnimatedSection>
 
@@ -178,7 +178,7 @@ export default function ArchivePage() {
           <AnimatedSection delay={100}>
             <div
               className="rounded-2xl overflow-hidden"
-              style={{ border: '1px solid rgba(59,130,246,0.1)' }}
+              style={{ border: '1px solid rgba(20,184,166,0.1)' }}
             >
               <table className="archive-table">
                 <thead>
@@ -190,7 +190,7 @@ export default function ArchivePage() {
                         style={{ color: 'inherit', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'inherit', fontSize: 'inherit', letterSpacing: 'inherit', textTransform: 'inherit', fontWeight: 'inherit' }}
                       >
                         Project Name
-                        {sortBy === 'name' && <span style={{ color: '#60A5FA' }}>{sortDir === 'desc' ? ' ↓' : ' ↑'}</span>}
+                        {sortBy === 'name' && <span style={{ color: '#2DD4BF' }}>{sortDir === 'desc' ? ' ↓' : ' ↑'}</span>}
                       </button>
                     </th>
                     <th style={{ width: '35%' }}>Tech Stack</th>
@@ -202,7 +202,7 @@ export default function ArchivePage() {
                         style={{ color: 'inherit', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'inherit', fontSize: 'inherit', letterSpacing: 'inherit', textTransform: 'inherit', fontWeight: 'inherit' }}
                       >
                         Year
-                        {sortBy === 'year' && <span style={{ color: '#60A5FA' }}>{sortDir === 'desc' ? ' ↓' : ' ↑'}</span>}
+                        {sortBy === 'year' && <span style={{ color: '#2DD4BF' }}>{sortDir === 'desc' ? ' ↓' : ' ↑'}</span>}
                       </button>
                     </th>
                     <th style={{ width: '10%' }} />
@@ -226,9 +226,9 @@ export default function ArchivePage() {
                               <span
                                 className="text-xs px-1.5 py-0.5 rounded font-outfit flex-shrink-0"
                                 style={{
-                                  background: 'rgba(59,130,246,0.1)',
-                                  color: '#60A5FA',
-                                  border: '1px solid rgba(59,130,246,0.2)',
+                                  background: 'rgba(20,184,166,0.1)',
+                                  color: '#2DD4BF',
+                                  border: '1px solid rgba(20,184,166,0.2)',
                                   fontSize: 10,
                                 }}
                               >
@@ -251,7 +251,14 @@ export default function ArchivePage() {
                                 {proj.name}
                               </span>
                             )}
-                          </div>
+                          {liveFor(proj.github) && (
+<a href={liveFor(proj.github)!} target="_blank" rel="noopener noreferrer"
+  className="inline-flex items-center gap-1 ml-2 text-xs px-2 py-0.5 rounded-full font-outfit whitespace-nowrap"
+  style={{ background: 'rgba(16,185,129,0.12)', border: '1px solid rgba(16,185,129,0.35)', color: '#34D399' }}>
+  <ExternalLink size={10} /> Live Demo
+</a>
+)}
+</div>
                         </td>
                         <td>
                           <span className="font-mono text-xs" style={{ color: '#475569' }}>
@@ -312,8 +319,8 @@ export default function ArchivePage() {
             <div
               className="flex items-center justify-between p-5 rounded-xl"
               style={{
-                background: 'rgba(12,18,32,0.6)',
-                border: '1px solid rgba(59,130,246,0.1)',
+                background: 'rgba(10,24,22,0.6)',
+                border: '1px solid rgba(20,184,166,0.1)',
               }}
             >
               <div>

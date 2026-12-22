@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Kartikey Kumar Tripathi — GenAI Engineer & Software Developer',
+  title: 'Kartikey Kumar Tripathi — Aspiring Data Analyst',
   description:
-    'Portfolio of Kartikey Kumar Tripathi — Building AI Applications, Intelligent Systems, and Scalable Software Solutions. Based in Lucknow, India.',
-  keywords: ['Kartikey Kumar Tripathi', 'GenAI Engineer', 'Software Developer', 'AI', 'Django', 'Python', 'Portfolio'],
+    'Data analyst portfolio: Python, SQL, data cleaning, analysis and visualisation projects.',
+  keywords: ['Kartikey Kumar Tripathi', 'Data Analyst', 'Data Analysis', 'SQL', 'Python', 'Pandas', 'Portfolio'],
   authors: [{ name: 'Kartikey Kumar Tripathi' }],
   openGraph: {
-    title: 'Kartikey Kumar Tripathi — GenAI Engineer & Software Developer',
-    description: 'Building AI Applications, Intelligent Systems, and Scalable Software Solutions.',
+    title: 'Kartikey Kumar Tripathi — Aspiring Data Analyst',
+    description: 'Data analyst portfolio: Python, SQL, data cleaning, analysis and visualisation projects.',
     type: 'website',
   },
 };
@@ -25,7 +25,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
           rel="stylesheet"
         />
       </head>

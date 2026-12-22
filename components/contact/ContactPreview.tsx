@@ -10,7 +10,7 @@ export default function ContactPreview() {
     <section
       id="contact"
       className="px-8 xl:px-14 2xl:px-20 py-20"
-      style={{ borderTop: '1px solid rgba(59,130,246,0.07)' }}
+      style={{ borderTop: '1px solid rgba(20,184,166,0.07)' }}
     >
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left: CTA text */}
@@ -21,7 +21,7 @@ export default function ContactPreview() {
             <span className="gradient-text">Amazing.</span>
           </h2>
           <p className="font-outfit text-base leading-relaxed mb-8" style={{ color: '#64748B' }}>
-            Open to opportunities, collaborations, AI projects, and software development roles.
+            Open to opportunities, collaborations, data projects, and data analyst roles.
             Whether you have a project in mind or just want to connect — reach out.
           </p>
 
@@ -40,9 +40,9 @@ export default function ContactPreview() {
             >
               <div
                 className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
-                style={{ background: 'rgba(59,130,246,0.12)', border: '1px solid rgba(59,130,246,0.25)' }}
+                style={{ background: 'rgba(20,184,166,0.12)', border: '1px solid rgba(20,184,166,0.25)' }}
               >
-                <Mail size={18} style={{ color: '#60A5FA' }} />
+                <Mail size={18} style={{ color: '#2DD4BF' }} />
               </div>
               <div>
                 <p className="font-syne font-semibold text-sm" style={{ color: '#F0F4FF' }}>Email</p>
@@ -112,12 +112,12 @@ export default function ContactPreview() {
           >
             <path
               d="M70 10L10 35L32 40L38 62L70 10Z"
-              stroke="#3B82F6"
+              stroke="#14B8A6"
               strokeWidth="2"
               strokeLinejoin="round"
-              fill="rgba(59,130,246,0.1)"
+              fill="rgba(20,184,166,0.1)"
             />
-            <path d="M32 40L44 52" stroke="#3B82F6" strokeWidth="1.5" strokeDasharray="3 3" />
+            <path d="M32 40L44 52" stroke="#14B8A6" strokeWidth="1.5" strokeDasharray="3 3" />
           </svg>
         </div>
       </div>

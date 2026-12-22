@@ -7,12 +7,12 @@ import AnimatedSection from '@/components/ui/AnimatedSection';
 import { skills } from '@/lib/data';
 
 const categoryMeta: Record<string, { Icon: LucideIcon; color: string }> = {
-  'Programming Languages':     { Icon: Code,     color: '#3B82F6' },
-  'Frameworks & Technologies': { Icon: Layers,   color: '#06B6D4' },
+  'Programming Languages':     { Icon: Code,     color: '#14B8A6' },
+  'Data Analysis & Visualisation': { Icon: Layers,   color: '#10B981' },
   'Databases':                 { Icon: Database, color: '#8B5CF6' },
   'Tools & Platforms':         { Icon: Wrench,   color: '#10B981' },
   'Core CS Concepts':          { Icon: BookOpen, color: '#F59E0B' },
-  'AI & GenAI (Learning)':     { Icon: Sparkles, color: '#EC4899' },
+  'Analytics Practice':          { Icon: Sparkles, color: '#EC4899' },
 };
 
 export default function SkillsPreview() {
@@ -20,7 +20,7 @@ export default function SkillsPreview() {
 
   return (
     <section id="skills" className="px-8 xl:px-14 2xl:px-20 py-20"
-      style={{ borderTop: '1px solid rgba(59,130,246,0.07)' }}>
+      style={{ borderTop: '1px solid rgba(20,184,166,0.07)' }}>
       <AnimatedSection className="flex items-end justify-between mb-12">
         <div>
           <span className="section-tag mb-4">Skills & Technologies</span>
